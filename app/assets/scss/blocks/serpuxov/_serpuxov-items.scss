@@ -1,0 +1,278 @@
+.serpuxov-item-1 {
+  height: 892px;
+  @include tablet {
+    width: 766px;
+    height: 586px;
+  }
+  @include mobile {
+    width: 374px;
+    height: 285px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 306px;
+    height: 231px;
+  }
+  background-image: url("/img/serpuxov/pic-01.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-01@2x.webp");
+  }
+}
+.serpuxov-item-2 {
+  width: 588px;
+  height: 695px;
+
+  @include tablet {
+    width: 378px;
+    height: 511px;
+  }
+
+  @include mobile {
+    width: 184px;
+    height: 249px;
+  }
+
+  @include mobile-serpuxov-xs {
+    width: 150px;
+    height: 186px;
+  }
+
+  background-image: url("/img/serpuxov/pic-02.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-02@2x.webp");
+  }
+}
+.serpuxov-item-3 {
+  width: 588px;
+  height: 695px;
+
+  @include tablet {
+    width: 378px;
+    height: 511px;
+  }
+  @include mobile {
+    width: 184px;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px;
+    height: 186px;
+  }
+  background-image: url("/img/serpuxov/pic-03.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-03@2x.webp");
+  }
+}
+.serpuxov-item-4 {
+  width: 389px;
+  height: 448px;
+
+  @include tablet {
+    width: 378px;
+    height: 512px;
+  }
+
+  @include mobile {
+    width: 184px;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px;
+    height: 186px;
+  }
+
+  background-image: url("/img/serpuxov/pic-04.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-04@2x.webp");
+  }
+}
+.serpuxov-item-5 {
+  width: 389px;
+  height: 448px;
+
+  @include tablet {
+    width: 378px;
+    height: 512px;
+  }
+
+  @include mobile {
+    width: 184px;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px;
+    height: 186px;
+  }
+  background-image: url("/img/serpuxov/pic-05.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-05@2x.webp");
+  }
+}
+.serpuxov-item-6 {
+  width: 389px;
+
+  height: 448px;
+
+  background-image: url("/img/serpuxov/pic-06.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-06@2x.webp");
+  }
+
+  @include tablet {
+    display: none;
+  }
+}
+.serpuxov-item-7 {
+  height: 894px;
+
+  @include tablet {
+    width: 766px;
+    height: 586px;
+  }
+  @include mobile {
+    width: 374px;
+    height: 285px;
+  }
+
+  @include mobile-serpuxov-xs {
+    width: 306px;
+    height: 231px;
+  }
+
+  background-image: url("/img/serpuxov/pic-07.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-07@2x.webp");
+  }
+}
+.serpuxov-item-8 {
+  width: 354px;
+  height: 345px;
+
+  @include tablet {
+    width: 378px;
+    height: 511px;
+  }
+
+  @include mobile {
+    width: 184px;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px;
+    height: 186px;
+  }
+  background-image: url("/img/serpuxov/pic-08.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-08@2x.webp");
+  }
+}
+.serpuxov-item-9 {
+  width: 354px;
+  height: 390px;
+  background-image: url("/img/serpuxov/pic-09.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-09@2x.webp");
+  }
+}
+.serpuxov-item-10 {
+  width: 458px;
+  height: 744px;
+
+  background-image: url("/img/serpuxov/pic-10.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-10@2x.webp");
+  }
+
+  @include tablet {
+    width: 766px;
+    height: 586px;
+    background-image: url("/img/serpuxov/pic-10-tablet.webp");
+    @include mediaBg() {
+      background-image: url("/img/serpuxov/pic-10-tablet@2x.webp");
+    }
+  }
+
+  @include mobile {
+    width: 374px;
+    height: 285px;
+  }
+
+  @include mobile-serpuxov-xs {
+    width: 306px;
+    height: 231px;
+  }
+}
+.serpuxov-item-11 {
+  width: 354px;
+  height: 345px;
+  @include tablet {
+    width: 378px;
+    height: 511px;
+  }
+
+  @include mobile {
+    width: 184px;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px;
+    height: 186px;
+  }
+  background-image: url("/img/serpuxov/pic-11.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-11@2x.webp");
+  }
+}
+.serpuxov-item-12 {
+  width: 354px;
+  height: 390px;
+  background-image: url("/img/serpuxov/pic-12.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-12@2x.webp");
+  }
+}
+.serpuxov-item-13 {
+  height: 695px;
+  width: 588px;
+
+  @include tablet {
+    width: 378px;
+    height: 511px;
+  }
+
+  @include mobile {
+    width: 184px;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px;
+    height: 186px;
+  }
+
+  background-image: url("/img/serpuxov/pic-13.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-13@2x.webp");
+  }
+}
+.serpuxov-item-14 {
+  height: 695px;
+  width: 588px;
+
+  @include tablet {
+    width: 378px;
+    height: 511px;
+  }
+
+  @include mobile {
+    width: 184px;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px;
+    height: 186px;
+  }
+
+  background-image: url("/img/serpuxov/pic-14.webp");
+  @include mediaBg() {
+    background-image: url("/img/serpuxov/pic-14@2x.webp");
+  }
+}
