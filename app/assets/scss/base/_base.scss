@@ -116,12 +116,12 @@ input[type="checkbox"] {
     font-weight: 400;
     font-size: 20px;
     line-height: 125%;
-    color: #9a9a9a;
+    color: var(--link-color);
     padding-bottom: 7px;
   }
 
   &--underline {
-    border-bottom: 1px solid #9a9a9a;
+    border-bottom: 1px solid var(--link-color);
   }
 
   &__text {
@@ -129,7 +129,7 @@ input[type="checkbox"] {
     font-weight: 400;
     font-size: 20px;
     line-height: 125%;
-    color: #9a9a9a;
+    color: var(--link-color);
     padding-bottom: 7px;
   }
 }
@@ -155,17 +155,23 @@ input[type="checkbox"] {
     font-weight: 400;
     font-size: 18px;
     line-height: 125%;
-    color: #9a9a9a;
+    color: var(--link-color);
     padding-bottom: 7px;
   }
 
   &--underline {
-    border-bottom: 1px solid #9a9a9a;
+    border-bottom: 1px solid var(--link-color);
   }
 }
 
 .text-arrow {
   padding-bottom: 7px;
+}
+
+.pages-navigation-descktop .text-arrow,
+.pages-navigation-tablet .text-arrow {
+  /* Recolor the grey arrow image to --link-color (#262626). */
+  filter: brightness(0) invert(0.149);
 }
 
 video {

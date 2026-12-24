@@ -1,183 +1,106 @@
 .tumen-filarmonia-item-1 {
-  height: 894px;
-
-  background-image: url("/img/tumen-filarmonia/pic-01.webp");
-  @include mediaBg() {
-    background-image: url("/img/tumen-filarmonia/pic-01@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 569px;
-  }
-
-  @include mobile {
-    width: 378px !important;
-    height: 285px;
-  }
-  @include mobile-serpuxov-xs {
-    width: 313px !important;
-    height: 231px;
-  }
+  @include project-item(
+    $image: "/img/tumen-filarmonia/pic-01.webp",
+    $image-2x: "/img/tumen-filarmonia/pic-01@2x.webp",
+    $height: 894px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 378px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
 }
 .tumen-filarmonia-item-2 {
-  height: 894px;
-
-  background-image: url("/img/tumen-filarmonia/pic-02.webp");
-  @include mediaBg() {
-    background-image: url("/img/tumen-filarmonia/pic-02@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 569px;
-  }
-
-  @include mobile {
-    width: 378px !important;
-    height: 285px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 313px !important;
-    height: 231px;
-  }
+  @include project-item(
+    $image: "/img/tumen-filarmonia/pic-02.webp",
+    $image-2x: "/img/tumen-filarmonia/pic-02@2x.webp",
+    $height: 894px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 378px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
 }
 .tumen-filarmonia-item-3 {
-  height: 894px;
-
-  background-image: url("/img/tumen-filarmonia/pic-03.webp");
-  @include mediaBg() {
-    background-image: url("/img/tumen-filarmonia/pic-03@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 569px;
-  }
-  @include mobile {
-    width: 378px !important;
-    height: 285px;
-  }
-  @include mobile-serpuxov-xs {
-    width: 313px !important;
-    height: 231px;
-  }
-
+  @include project-item(
+    $image: "/img/tumen-filarmonia/pic-03.webp",
+    $image-2x: "/img/tumen-filarmonia/pic-03@2x.webp",
+    $height: 894px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 378px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
 }
 .tumen-filarmonia-item-4 {
-  width: 516px !important;
-  height: 494px;
-
-  background-image: url("/img/tumen-filarmonia/pic-04.webp");
-  @include mediaBg() {
-    background-image: url("/img/tumen-filarmonia/pic-04@2x.webp");
-  }
-
-  @include tablet {
-    width: 378px !important;
-    height: 511px;
-  }
-
-  @include mobile {
-    width: 184px !important;
-    height: 249px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 150px !important;
-    height: 186px;
-  }
+  @include project-item(
+    $image: "/img/tumen-filarmonia/pic-04.webp",
+    $image-2x: "/img/tumen-filarmonia/pic-04@2x.webp",
+    $height: 494px,
+    $width: 516px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
 }
 .tumen-filarmonia-item-5 {
-  width: 516px !important;
-  height: 561px;
-
-  background-image: url("/img/tumen-filarmonia/pic-05.webp");
-  @include mediaBg() {
-    background-image: url("/img/tumen-filarmonia/pic-05@2x.webp");
-  }
-
-  @include tablet {
-    width: 378px !important;
-    height: 511px;
-  }
-
-  @include mobile {
-    width: 184px !important;
-    height: 249px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 150px !important;
-    height: 186px;
-  }
-
+  @include project-item(
+    $image: "/img/tumen-filarmonia/pic-05.webp",
+    $image-2x: "/img/tumen-filarmonia/pic-05@2x.webp",
+    $height: 561px,
+    $width: 516px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
 }
 .tumen-filarmonia-item-6 {
-  width: 656px !important;
-  height: 1066px;
-
-  background-image: url("/img/tumen-filarmonia/pic-06.webp");
-  @include mediaBg() {
-    background-image: url("/img/tumen-filarmonia/pic-06@2x.webp");
-  }
-
-  @include tablet {
-    display: none;
-  }
-
-  @include mobile {
-    width: 184px !important;
-    height: 249px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 150px !important;
-    height: 186px;
-  }
+  @include project-item(
+    $image: "/img/tumen-filarmonia/pic-06.webp",
+    $image-2x: "/img/tumen-filarmonia/pic-06@2x.webp",
+    $height: 1066px,
+    $width: 656px,
+    $tablet-display: none,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
 }
 .tumen-filarmonia-item-7 {
-  height: 894px;
-
-  background-image: url("/img/tumen-filarmonia/pic-07.webp");
-  @include mediaBg() {
-    background-image: url("/img/tumen-filarmonia/pic-07@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 569px;
-  }
-
-  @include mobile {
-    width: 378px !important;
-    height: 285px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 313px !important;
-    height: 231px;
-  }
+  @include project-item(
+    $image: "/img/tumen-filarmonia/pic-07.webp",
+    $image-2x: "/img/tumen-filarmonia/pic-07@2x.webp",
+    $height: 894px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 378px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
 }
 .tumen-filarmonia-item-8 {
-  height: 894px;
-  background-image: url("/img/tumen-filarmonia/pic-08.webp");
-  @include mediaBg() {
-    background-image: url("/img/tumen-filarmonia/pic-08@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 569px;
-  }
-
-  @include mobile {
-    width: 378px !important;
-    height: 285px;
-  }
-  @include mobile-serpuxov-xs {
-    width: 313px !important;
-    height: 231px;
-  }
+  @include project-item(
+    $image: "/img/tumen-filarmonia/pic-08.webp",
+    $image-2x: "/img/tumen-filarmonia/pic-08@2x.webp",
+    $height: 894px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 378px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
 }

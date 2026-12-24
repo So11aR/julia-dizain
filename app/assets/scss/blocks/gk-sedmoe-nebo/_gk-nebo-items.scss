@@ -1,0 +1,176 @@
+.gk-nebo-item-1 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-01.webp",
+    $image-2x: "/img/gk-nebo/pic-01@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
+.gk-nebo-item-2 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-02.webp",
+    $image-2x: "/img/gk-nebo/pic-02@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
+.gk-nebo-item-3 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-03.webp",
+    $image-2x: "/img/gk-nebo/pic-03@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
+.gk-nebo-item-4 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-04.webp",
+    $image-2x: "/img/gk-nebo/pic-04@2x.webp",
+    $height: 695px,
+    $width: 588px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}
+.gk-nebo-item-5 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-05.webp",
+    $image-2x: "/img/gk-nebo/pic-05@2x.webp",
+    $height: 695px,
+    $width: 588px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}
+.gk-nebo-item-6 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-06.webp",
+    $image-2x: "/img/gk-nebo/pic-06@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
+.gk-nebo-item-7 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-07.webp",
+    $image-2x: "/img/gk-nebo/pic-07@2x.webp",
+    $height: 345px,
+    $tablet-width: 378px,
+    $tablet-height: 512px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}
+.gk-nebo-item-8 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-08.webp",
+    $image-2x: "/img/gk-nebo/pic-08@2x.webp",
+    $height: 390px,
+    $width: 354px,
+    $tablet-width: 378px,
+    $tablet-height: 510px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}
+.gk-nebo-item-9 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-09.webp",
+    $image-2x: "/img/gk-nebo/pic-09@2x.webp",
+    $height: 744px,
+    $width: 458px,
+    $tablet-width: 378px,
+    $tablet-height: 512px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}
+.gk-nebo-item-10 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-10.webp",
+    $image-2x: "/img/gk-nebo/pic-10@2x.webp",
+    $height: 345px,
+    $width: 354px,
+    $tablet-width: 378px,
+    $tablet-height: 512px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}
+.gk-nebo-item-11 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-11.webp",
+    $image-2x: "/img/gk-nebo/pic-11@2x.webp",
+    $height: 390px,
+    $width: 354px,
+    $tablet-display: none,
+    $mobile-width: 379px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
+.gk-nebo-item-12 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-12.webp",
+    $image-2x: "/img/gk-nebo/pic-12@2x.webp",
+    $height: 688px,
+    $width: 588px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}
+.gk-nebo-item-13 {
+  @include project-item(
+    $image: "/img/gk-nebo/pic-13.webp",
+    $image-2x: "/img/gk-nebo/pic-13@2x.webp",
+    $height: 688px,
+    $width: 588px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}

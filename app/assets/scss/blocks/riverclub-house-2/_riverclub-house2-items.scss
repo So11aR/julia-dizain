@@ -1,0 +1,80 @@
+.riverclub-house2-item-1 {
+  @include project-item(
+    $image: "/img/riverclub-house2/pic-01.webp",
+    $image-2x: "/img/riverclub-house2/pic-01@2x.webp",
+    $height: 894px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 300px,
+    $xs-height: 231px
+  );
+}
+.riverclub-house2-item-2 {
+  @include project-item(
+    $image: "/img/riverclub-house2/pic-02.webp",
+    $image-2x: "/img/riverclub-house2/pic-02@2x.webp",
+    $height: 894px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 300px,
+    $xs-height: 231px
+  );
+}
+.riverclub-house2-item-3 {
+  @include project-item(
+    $image: "/img/riverclub-house2/pic-03.webp",
+    $image-2x: "/img/riverclub-house2/pic-03@2x.webp",
+    $height: 494px,
+    $width: 516px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 142px,
+    $xs-height: 186px
+  );
+}
+.riverclub-house2-item-4 {
+  @include project-item(
+    $image: "/img/riverclub-house2/pic-04.webp",
+    $image-2x: "/img/riverclub-house2/pic-04@2x.webp",
+    $height: 561px,
+    $width: 516px,
+    $tablet-display: none,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 142px,
+    $xs-height: 186px
+  );
+}
+.riverclub-house2-item-5 {
+  @include project-item(
+    $image: "/img/riverclub-house2/pic-05.webp",
+    $image-2x: "/img/riverclub-house2/pic-05@2x.webp",
+    $height: 1066px,
+    $width: 656px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 142px,
+    $xs-height: 186px
+  );
+}
+.riverclub-house2-item-6 {
+  @include project-item(
+    $image: "/img/riverclub-house2/pic-06.webp",
+    $image-2x: "/img/riverclub-house2/pic-06@2x.webp",
+    $height: 894px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 300px,
+    $xs-height: 231px
+  );
+}

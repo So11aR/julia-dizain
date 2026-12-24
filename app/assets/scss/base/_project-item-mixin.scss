@@ -1,0 +1,78 @@
+@mixin project-item(
+  $image,
+  $image-2x,
+  $height,
+  $width: null,
+  $max-width: null,
+  $tablet-width: null,
+  $tablet-height: null,
+  $tablet-display: null,
+  $tablet-margin-top: null,
+  $tablet-background-size: null,
+  $tablet-image: null,
+  $tablet-image-2x: null,
+  $mobile-width: null,
+  $mobile-height: null,
+  $xs-width: null,
+  $xs-height: null
+) {
+  @if $width != null {
+    width: $width;
+  }
+  @if $max-width != null {
+    max-width: $max-width;
+  }
+  height: $height;
+  background-image: url("#{$image}");
+  @include mediaBg() {
+    background-image: url("#{$image-2x}");
+  }
+
+  @if $tablet-display != null or $tablet-width != null or $tablet-height != null or $tablet-margin-top != null or $tablet-background-size != null or $tablet-image != null {
+    @include tablet {
+      @if $tablet-display != null {
+        display: $tablet-display;
+      }
+      @if $tablet-width != null {
+        width: $tablet-width;
+      }
+      @if $tablet-height != null {
+        height: $tablet-height;
+      }
+      @if $tablet-margin-top != null {
+        margin-top: $tablet-margin-top;
+      }
+      @if $tablet-background-size != null {
+        background-size: $tablet-background-size;
+      }
+      @if $tablet-image != null {
+        background-image: url("#{$tablet-image}");
+        @include mediaBg() {
+          background-image: url("#{$tablet-image-2x}");
+        }
+      }
+    }
+  }
+
+  @if $mobile-width != null or $mobile-height != null {
+    @include mobile {
+      @if $mobile-width != null {
+        width: $mobile-width;
+      }
+      @if $mobile-height != null {
+        height: $mobile-height;
+      }
+    }
+  }
+
+  @if $xs-width != null or $xs-height != null {
+    @include mobile-serpuxov-xs {
+      @if $xs-width != null {
+        width: $xs-width;
+      }
+      @if $xs-height != null {
+        height: $xs-height;
+      }
+    }
+  }
+}

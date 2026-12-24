@@ -1,117 +1,67 @@
 .masterskaya-item-1 {
-  height: 892px;
-
-  background-image: url("/img/masterskaya/pic-01.webp");
-  @include mediaBg() {
-    background-image: url("/img/masterskaya/pic-01@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 591px;
-  }
-  @include mobile {
-    width: 380px !important;
-    height: 285px;
-  }
-  @include mobile-serpuxov-xs {
-    width: 313px !important;
-    height: 231px;
-  }
-
+  @include project-item(
+    $image: "/img/masterskaya/pic-01.webp",
+    $image-2x: "/img/masterskaya/pic-01@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 591px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
 }
 .masterskaya-item-2 {
-  width: 588px !important;
-  height: 695px;
-
-  background-image: url("/img/masterskaya/pic-02.webp");
-  @include mediaBg() {
-    background-image: url("/img/masterskaya/pic-02@2x.webp");
-  }
-
-  @include tablet {
-    width: 380px !important;
-    height: 514px;
-  }
-
-  @include mobile {
-    width: 184px !important;
-    height: 249px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 150px !important;
-    height: 186px;
-  }
+  @include project-item(
+    $image: "/img/masterskaya/pic-02.webp",
+    $image-2x: "/img/masterskaya/pic-02@2x.webp",
+    $height: 695px,
+    $width: 588px,
+    $tablet-width: 380px,
+    $tablet-height: 514px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
 }
 .masterskaya-item-3 {
-  width: 588px !important;
-  height: 695px;
-
-  background-image: url("/img/masterskaya/pic-03.webp");
-  @include mediaBg() {
-    background-image: url("/img/masterskaya/pic-03@2x.webp");
-  }
-
-  @include tablet {
-    width: 380px !important;
-    height: 514px;
-  }
-  @include mobile {
-    width: 184px !important;
-    height: 249px;
-  }
-  @include mobile-serpuxov-xs {
-    width: 150px !important;
-    height: 186px;
-  }
-
+  @include project-item(
+    $image: "/img/masterskaya/pic-03.webp",
+    $image-2x: "/img/masterskaya/pic-03@2x.webp",
+    $height: 695px,
+    $width: 588px,
+    $tablet-width: 380px,
+    $tablet-height: 514px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
 }
 .masterskaya-item-4 {
-  height: 892px;
-
-  background-image: url("/img/masterskaya/pic-04.webp");
-  @include mediaBg() {
-    background-image: url("/img/masterskaya/pic-04@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 591px;
-  }
-
-  @include mobile {
-    width: 380px !important;
-    height: 285px;
-  }
-  @include mobile-serpuxov-xs {
-    width: 313px !important;
-    height: 231px;
-  }
-
-
+  @include project-item(
+    $image: "/img/masterskaya/pic-04.webp",
+    $image-2x: "/img/masterskaya/pic-04@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 591px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
 }
 .masterskaya-item-5 {
-  height: 892px;
-
-  background-image: url("/img/masterskaya/pic-05.webp");
-  @include mediaBg() {
-    background-image: url("/img/masterskaya/pic-05@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 591px;
-  }
-
-  @include mobile {
-    width: 380px !important;
-    height: 285px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 313px !important;
-    height: 231px;
-  }
-
+  @include project-item(
+    $image: "/img/masterskaya/pic-05.webp",
+    $image-2x: "/img/masterskaya/pic-05@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 591px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
 }

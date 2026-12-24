@@ -1,0 +1,93 @@
+.belgrad-guests-item-1 {
+  @include project-item(
+    $image: "/img/belgrad-guests/pic-01.webp",
+    $image-2x: "/img/belgrad-guests/pic-01@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 589px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
+.belgrad-guests-item-2 {
+  @include project-item(
+    $image: "/img/belgrad-guests/pic-02.webp",
+    $image-2x: "/img/belgrad-guests/pic-02@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 589px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
+.belgrad-guests-item-3 {
+  @include project-item(
+    $image: "/img/belgrad-guests/pic-03.webp",
+    $image-2x: "/img/belgrad-guests/pic-03@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 589px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
+.belgrad-guests-item-4 {
+  @include project-item(
+    $image: "/img/belgrad-guests/pic-04.webp",
+    $image-2x: "/img/belgrad-guests/pic-04@2x.webp",
+    $height: 695px,
+    $width: 588px,
+    $tablet-width: 379px,
+    $tablet-height: 514px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}
+.belgrad-guests-item-5 {
+  @include project-item(
+    $image: "/img/belgrad-guests/pic-05.webp",
+    $image-2x: "/img/belgrad-guests/pic-05@2x.webp",
+    $height: 695px,
+    $width: 588px,
+    $tablet-width: 379px,
+    $tablet-height: 514px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
+}
+.belgrad-guests-item-6 {
+  @include project-item(
+    $image: "/img/belgrad-guests/pic-06.webp",
+    $image-2x: "/img/belgrad-guests/pic-06@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 589px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
+.belgrad-guests-item-7 {
+  @include project-item(
+    $image: "/img/belgrad-guests/pic-07.webp",
+    $image-2x: "/img/belgrad-guests/pic-07@2x.webp",
+    $height: 892px,
+    $tablet-width: 768px,
+    $tablet-height: 589px,
+    $mobile-width: 380px,
+    $mobile-height: 285px,
+    $xs-width: 313px,
+    $xs-height: 231px
+  );
+}
