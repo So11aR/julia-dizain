@@ -1,0 +1,90 @@
+.baza-otdyha-item-1 {
+  width: 588px !important;
+  height: 747px;
+
+  background-image: url("/img/baza-otdyha/pic-01.webp");
+  @include mediaBg() {
+    background-image: url("/img/baza-otdyha/pic-01@2x.webp");
+  }
+
+  @include tablet {
+    width: 378px !important;
+    height: 511px;
+  }
+  @include mobile {
+    width: 184px !important;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px !important;
+    height: 186px;
+  }
+
+}
+.baza-otdyha-item-2 {
+  width: 588px !important;
+  height: 747px;
+
+  background-image: url("/img/baza-otdyha/pic-02.webp");
+  @include mediaBg() {
+    background-image: url("/img/baza-otdyha/pic-02@2x.webp");
+  }
+
+  @include tablet {
+    width: 378px !important;
+    height: 511px;
+  }
+
+  @include mobile {
+    width: 184px !important;
+    height: 249px;
+  }
+
+  @include mobile-serpuxov-xs {
+    width: 150px !important;
+    height: 186px;
+  }
+}
+.baza-otdyha-item-3 {
+  width: 588px !important;
+  height: 747px;
+  background-image: url("/img/baza-otdyha/pic-03.webp");
+  @include mediaBg() {
+    background-image: url("/img/baza-otdyha/pic-03@2x.webp");
+  }
+
+  @include tablet {
+    width: 378px !important;
+    height: 511px;
+  }
+  @include mobile {
+    width: 184px !important;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px !important;
+    height: 186px;
+  }
+}
+.baza-otdyha-item-4 {
+  width: 588px !important;
+  height: 747px;
+  background-image: url("/img/baza-otdyha/pic-04.webp");
+  @include mediaBg() {
+    background-image: url("/img/baza-otdyha/pic-04@2x.webp");
+  }
+
+  @include tablet {
+    width: 378px !important;
+    height: 511px;
+  }
+
+  @include mobile {
+    width: 184px !important;
+    height: 249px;
+  }
+  @include mobile-serpuxov-xs {
+    width: 150px !important;
+    height: 186px;
+  }
+}

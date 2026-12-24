@@ -2,3 +2,10 @@ node_modules
 .webp
 .DS_Store
 .vscode
+.nuxt
+.output
+.nitro
+.data
+dist
+.env
+.env.*

@@ -1,0 +1,42 @@
+@mixin mediaBg() {
+	@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+	    @content;
+    }
+}
+
+@mixin semi-desktop () {
+	@media (max-width: 1780px) {
+	@content;
+}
+}
+
+@mixin tablet () {
+    @media (max-width: 1220px) {
+		@content;
+	}
+}
+
+@mixin mobile () {
+    @media (max-width: 820px) {
+		@content;
+	}
+}
+
+@mixin mobile-uslugi-xs () {
+		@media (max-width: 390px) {
+		@content;
+	}
+}
+
+@mixin mobile-serpuxov-xs () {
+		@media (max-width: 390px) {
+		@content;
+	}
+}
+
+
+@mixin mobile-xs () {
+		@media (max-width: 350px) {
+		@content;
+	}
+}
