@@ -1,45 +1,28 @@
 .game-item-2 {
-  width: 588px !important;
-  height: 695px;
-
-  @include tablet {
-    width: 378px !important;
-    height: 511px;
-  }
-
-  @include mobile {
-    width: 184px !important;
-    height: 249px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 150px !important;
-    height: 186px;
-  }
-
-  background-image: url("/img/game/pic-01.webp");
-  @include mediaBg() {
-    background-image: url("/img/game/pic-01@2x.webp");
-  }
+  @include project-item(
+    $image: "/img/game/pic-01.webp",
+    $image-2x: "/img/game/pic-01@2x.webp",
+    $height: 695px,
+    $width: 588px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
 }
 .game-item-3 {
-  width: 588px !important;
-  height: 695px;
-
-  @include tablet {
-    width: 378px !important;
-    height: 511px;
-  }
-  @include mobile {
-    width: 184px !important;
-    height: 249px;
-  }
-  @include mobile-serpuxov-xs {
-    width: 150px !important;
-    height: 186px;
-  }
-  background-image: url("/img/game/pic-02.webp");
-  @include mediaBg() {
-    background-image: url("/img/game/pic-02@2x.webp");
-  }
+  @include project-item(
+    $image: "/img/game/pic-02.webp",
+    $image-2x: "/img/game/pic-02@2x.webp",
+    $height: 695px,
+    $width: 588px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
 }

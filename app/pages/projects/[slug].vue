@@ -65,6 +65,17 @@ function onContentClick(event: MouseEvent) {
 			:pagination="project.pagination"
 		/>
 
-		<div class="project-content" @click="onContentClick" v-html="content"></div>
+		<div class="project-content" @click="onContentClick">
+			<main :class="project.mainClass">
+				<div class="container">
+					<ProjectBreadcrumbs
+						:category="project.breadcrumbCategory"
+						:title="project.breadcrumbTitle"
+						:tablet-arrow-in-picture="project.breadcrumbTabletArrowInPicture ?? true"
+					/>
+					<div v-html="content"></div>
+				</div>
+			</main>
+		</div>
 	</div>
 </template>

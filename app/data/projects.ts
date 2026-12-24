@@ -8,6 +8,10 @@ export interface ProjectPageData {
 	title: string
 	titleHtml: string
 	category: string
+	breadcrumbCategory: string
+	breadcrumbTitle: string
+	breadcrumbTabletArrowInPicture?: boolean
+	mainClass: string
 	pagination: boolean
 	slides: ProjectSlide[]
 }
@@ -18,6 +22,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Автосалон",
 		titleHtml: "Автосалон",
 		category: "Архитектура",
+		breadcrumbCategory: "Архитектура",
+		breadcrumbTitle: "Автосалон",
+		mainClass: "avtosalon-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/avtosalon/slides/slide-1.webp", srcSet: "/img/avtosalon/slides/slide-1.webp 1x, /img/avtosalon/slides/slide-1@2x.webp 2x" },
@@ -31,6 +38,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "База отдыха",
 		titleHtml: "База отдыха",
 		category: "Архитектура",
+		breadcrumbCategory: "Архитектура",
+		breadcrumbTitle: "База отдыха",
+		mainClass: "baza-otdyha-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/baza-otdyha/slides/slide-1.webp", srcSet: "/img/baza-otdyha/slides/slide-1.webp 1x, /img/baza-otdyha/slides/slide-1@2x.webp 2x" },
@@ -42,6 +52,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Проект переоборудования и перепланировки гостиницы «Белград» с реновацией номерного фонда",
 		titleHtml: "Проект переоборудования и перепланировки гостиницы «Белград» с реновацией номерного фонда",
 		category: "Интерьеры",
+		breadcrumbCategory: "Интерьеры",
+		breadcrumbTitle: "Гостиница «Белград»",
+		mainClass: "belgrad-guests-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/belgrad-guests/slides/slide-1.webp", srcSet: "/img/belgrad-guests/slides/slide-1.webp 1x, /img/belgrad-guests/slides/slide-1@2x.webp 2x" },
@@ -55,6 +68,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Чемпионат «Битва Роботов» г. Москва",
 		titleHtml: "Чемпионат «Битва Роботов» г. Москва",
 		category: "Проектирование и изготовление декораций",
+		breadcrumbCategory: "Проектирование и изготовление декораций",
+		breadcrumbTitle: "Чемпионат «Битва Роботов» г. Москва",
+		mainClass: "rus-vyzov",
 		pagination: false,
 		slides: [
 			{ image: "/img/bitva-robotov/slides/slide-1.webp", srcSet: "/img/bitva-robotov/slides/slide-1.webp 1x, /img/bitva-robotov/slides/slide-1@2x.webp 2x" },
@@ -65,6 +81,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Гардеробные комнаты",
 		titleHtml: "Гардеробные комнаты",
 		category: "Проектирование",
+		breadcrumbCategory: "Проектирование",
+		breadcrumbTitle: "Гардеробные комнаты",
+		mainClass: "magadan-main",
 		pagination: false,
 		slides: [
 			{ image: "/img/dressing-rooms/slides/slide-1.webp", srcSet: "/img/dressing-rooms/slides/slide-1.webp 1x, /img/dressing-rooms/slides/slide-1@2x.webp 2x" },
@@ -75,6 +94,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Международный фестиваль молодежи 2026. г. Екатеринбург, Россия",
 		titleHtml: "Международный фестиваль молодежи<br /> 2026. г. Екатеринбург, Россия",
 		category: "Проектирование и изготовление декораций",
+		breadcrumbCategory: "Проектирование и изготовление декораций",
+		breadcrumbTitle: "Международный фестиваль молодежи",
+		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
 			{ image: "/img/festival-molodezhi/slides/slide-1.webp", srcSet: "/img/festival-molodezhi/slides/slide-1.webp 1x, /img/festival-molodezhi/slides/slide-1@2x.webp 2x" },
@@ -85,6 +107,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Игра. Проектирование, изготовление, монтаж декораций",
 		titleHtml: "Игра. Проектирование, изготовление, монтаж декораций",
 		category: "Создание студийных декораций",
+		breadcrumbCategory: "Создание студийных декораций",
+		breadcrumbTitle: "Игра",
+		mainClass: "game-main",
 		pagination: false,
 		slides: [
 			{ image: "/img/game/slides/slide-01.webp", srcSet: "/img/game/slides/slide-01.webp 1x, /img/game/slides/slide-01@2x.webp 2x" },
@@ -95,6 +120,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Квартира, ЖК Седьмое небо",
 		titleHtml: "Квартира, ЖК Седьмое небо",
 		category: "Интерьеры",
+		breadcrumbCategory: "Интерьеры",
+		breadcrumbTitle: "Квартира, ЖК Седьмое небо",
+		mainClass: "gk-nebo-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/gk-nebo/slides/slide-1.webp", srcSet: "/img/gk-nebo/slides/slide-1.webp 1x, /img/gk-nebo/slides/slide-1@2x.webp 2x" },
@@ -108,6 +136,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Гостевой дом, посёлок Ривер Клаб",
 		titleHtml: "Гостевой дом, посёлок Ривер Клаб",
 		category: "Интерьеры",
+		breadcrumbCategory: "Интерьеры",
+		breadcrumbTitle: "Гостевой дом, поселок Ривер Клаб",
+		mainClass: "riverclub-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/river-club-guest/slides/slide-1.webp", srcSet: "/img/river-club-guest/slides/slide-1.webp 1x, /img/river-club-guest/slides/slide-1@2x.webp 2x" },
@@ -121,6 +152,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Жилой дом, поселок Ривер Клаб",
 		titleHtml: "Жилой дом, поселок Ривер Клаб",
 		category: "Интерьеры",
+		breadcrumbCategory: "Интерьеры",
+		breadcrumbTitle: "Жилой дом, поселок Ривер Клаб",
+		mainClass: "house-riverclub-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/house-riverclub/slides/slide-1.webp", srcSet: "/img/house-riverclub/slides/slide-1.webp 1x, /img/house-riverclub/slides/slide-1@2x.webp 2x" },
@@ -134,6 +168,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Производственный кластер",
 		titleHtml: "Производственный кластер",
 		category: "Территориальное планирование",
+		breadcrumbCategory: "Территориальное планирование",
+		breadcrumbTitle: "Производственный кластер",
+		mainClass: "klaster-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/klaster/slides/slide-1.webp", srcSet: "/img/klaster/slides/slide-1.webp 1x, /img/klaster/slides/slide-1@2x.webp 2x" },
@@ -146,6 +183,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Концепция отеля в Хибинах Мурманская область",
 		titleHtml: "Концепция отеля в Хибинах Мурманская область",
 		category: "Территориальное планирование",
+		breadcrumbCategory: "Территориальное планирование",
+		breadcrumbTitle: "Концепция отеля в Хибинах Мурманская область",
+		mainClass: "klaster-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/koncepciya-otelya-v-hibinah/slides/slide-01.webp", srcSet: "/img/koncepciya-otelya-v-hibinah/slides/slide-01.webp 1x, /img/koncepciya-otelya-v-hibinah/slides/slide-01@2x.webp 2x" },
@@ -158,6 +198,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Реконструкция Ледового дворца г. Тюмень",
 		titleHtml: "Реконструкция Ледового дворца г. Тюмень",
 		category: "Архитектура",
+		breadcrumbCategory: "Архитектура",
+		breadcrumbTitle: "Реконструкция ледового дворца г. Тюмень",
+		mainClass: "ledoviy-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/ledoviy/slides/slide-1.webp", srcSet: "/img/ledoviy/slides/slide-1.webp 1x, /img/ledoviy/slides/slide-1@2x.webp 2x" },
@@ -171,6 +214,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Жилой дом, г. Магадан",
 		titleHtml: "Жилой дом, г. Магадан",
 		category: "Архитектура",
+		breadcrumbCategory: "Архитектура",
+		breadcrumbTitle: "Жилой дом, г. Магадан",
+		mainClass: "magadan-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/magadan/slides/slide-1.webp", srcSet: "/img/magadan/slides/slide-1.webp 1x, /img/magadan/slides/slide-1@2x.webp 2x" },
@@ -184,6 +230,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Мастерская",
 		titleHtml: "Мастерская",
 		category: "Интерьеры",
+		breadcrumbCategory: "Интерьеры",
+		breadcrumbTitle: "Мастерская",
+		mainClass: "masterskaya-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/masterskaya/slides/slide-1.webp", srcSet: "/img/masterskaya/slides/slide-1.webp 1x, /img/masterskaya/slides/slide-1@2x.webp 2x" },
@@ -197,6 +246,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Проектирование декораций. Национальный конкурс «Мисс Россия». 2025 г.",
 		titleHtml: "Проектирование декораций. Национальный конкурс «Мисс Россия». 2025 г.",
 		category: "Проектирование декораций",
+		breadcrumbCategory: "Проектирование декораций",
+		breadcrumbTitle: "Национальный конкурс «Мисс Россия» 2025 г.",
+		mainClass: "klaster-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/miss-rossiya/slides/slide-01.webp", srcSet: "/img/miss-rossiya/slides/slide-01.webp 1x, /img/miss-rossiya/slides/slide-01@2x.webp 2x" },
@@ -209,6 +261,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Национальный конкурс «Мисс Россия». 2026 г.",
 		titleHtml: "Национальный конкурс «Мисс Россия». 2026 г.",
 		category: "",
+		breadcrumbCategory: "Проектирование и изготовление декораций",
+		breadcrumbTitle: "Национальный конкурс «Мисс Россия». 2026 г.",
+		breadcrumbTabletArrowInPicture: false,
+		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
 			{ image: "/img/nacionalnyj-konkurs-miss-rossiya/slides/slide-1.webp", srcSet: "/img/nacionalnyj-konkurs-miss-rossiya/slides/slide-1.webp 1x, /img/nacionalnyj-konkurs-miss-rossiya/slides/slide-1@2x.webp 2x" },
@@ -219,6 +275,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Навес для авто",
 		titleHtml: "Навес для авто",
 		category: "Архитектура",
+		breadcrumbCategory: "Архитектура",
+		breadcrumbTitle: "Навес для авто",
+		mainClass: "naves-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/naves/slides/slide-1.webp", srcSet: "/img/naves/slides/slide-1.webp 1x, /img/naves/slides/slide-1@2x.webp 2x" },
@@ -232,6 +291,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Магазин ОБИ",
 		titleHtml: "Магазин ОБИ",
 		category: "Архитектура",
+		breadcrumbCategory: "Архитектура",
+		breadcrumbTitle: "Магазин Оби",
+		mainClass: "obi-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/obi/slides/slide-1.webp", srcSet: "/img/obi/slides/slide-1.webp 1x, /img/obi/slides/slide-1@2x.webp 2x" },
@@ -244,6 +306,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Офис",
 		titleHtml: "Офис",
 		category: "Интерьеры",
+		breadcrumbCategory: "Интерьеры",
+		breadcrumbTitle: "Офис",
+		mainClass: "office-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/office/slides/slide-1.webp", srcSet: "/img/office/slides/slide-1.webp 1x, /img/office/slides/slide-1@2x.webp 2x" },
@@ -257,6 +322,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Жилой дом, пос. Ривер Клаб",
 		titleHtml: "Жилой дом, пос. Ривер Клаб",
 		category: "Архитектура",
+		breadcrumbCategory: "Архитектура",
+		breadcrumbTitle: "Жилой дом, пос. Ривер Клаб",
+		mainClass: "riverclub-house2-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/riverclub-house2/slides/slide-1.webp", srcSet: "/img/riverclub-house2/slides/slide-1.webp 1x, /img/riverclub-house2/slides/slide-1@2x.webp 2x" },
@@ -270,6 +338,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Жилой дом, пос. Ривер Клаб",
 		titleHtml: "Жилой дом, пос. Ривер Клаб",
 		category: "Архитектура",
+		breadcrumbCategory: "Архитектура",
+		breadcrumbTitle: "Жилой дом, пос. Ривер Клаб",
+		mainClass: "riverclub-house3-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/riverclub-house3/slides/slide-1.webp", srcSet: "/img/riverclub-house3/slides/slide-1.webp 1x, /img/riverclub-house3/slides/slide-1@2x.webp 2x" },
@@ -283,6 +354,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Программа «Русский шеф» ТК «Пятница».",
 		titleHtml: "Программа «Русский шеф» ТК «Пятница».",
 		category: "Проектирование и изготовление декораций",
+		breadcrumbCategory: "Проектирование и изготовление декораций",
+		breadcrumbTitle: "Программа «Русский шеф» ТК «Пятница»",
+		mainClass: "baza-otdyha-main",
 		pagination: false,
 		slides: [
 			{ image: "/img/russkij-shef/slides/slide-1.webp", srcSet: "/img/russkij-shef/slides/slide-1.webp 1x, /img/russkij-shef/slides/slide-1@2x.webp 2x" },
@@ -293,6 +367,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Декорации для турнира «Русский Вызов 2025»",
 		titleHtml: "Декорации для турнира «Русский Вызов 2025»",
 		category: "Проектирование",
+		breadcrumbCategory: "Проектирование",
+		breadcrumbTitle: "Декорации для турнира «Русский Вызов 2025»",
+		mainClass: "rus-vyzov",
 		pagination: false,
 		slides: [
 			{ image: "/img/rus-vyzov/slides/slide-1.webp", srcSet: "/img/rus-vyzov/slides/slide-1.webp 1x, /img/rus-vyzov/slides/slide-1@2x.webp 2x" },
@@ -303,6 +380,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Жилой дом, г. Серпухов",
 		titleHtml: "Жилой дом, г. Серпухов",
 		category: "Интерьеры",
+		breadcrumbCategory: "Интерьеры",
+		breadcrumbTitle: "Гостевой дом, поселок Ривер Клаб",
+		mainClass: "serpuxov-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/serpuxov/slides/slide-1.webp", srcSet: "/img/serpuxov/slides/slide-1.webp 1x, /img/serpuxov/slides/slide-1@2x.webp 2x" },
@@ -316,6 +396,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Эскиз благоустройства территории у стадиона «Искра»",
 		titleHtml: "Эскиз благоустройства территории у стадиона «Искра»",
 		category: "Территориальное планирование",
+		breadcrumbCategory: "Территориальное планирование",
+		breadcrumbTitle: "Эскиз благоустройства территории у стадиона «Искра»",
+		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
 			{ image: "/img/stadion-iskra/slides/slide-01.webp", srcSet: "/img/stadion-iskra/slides/slide-01.webp 1x, /img/stadion-iskra/slides/slide-01@2x.webp 2x" },
@@ -326,6 +409,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Студия. Новый год 2026 на RUTUBE",
 		titleHtml: "Студия. Новый год 2026 на RUTUBE",
 		category: "Проектирование и изготовление декораций",
+		breadcrumbCategory: "Проектирование и изготовление декораций",
+		breadcrumbTitle: "Студия. Новый год 2026 на RUTUBE",
+		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
 			{ image: "/img/studia-rutube/slides/slide-1.webp", srcSet: "/img/studia-rutube/slides/slide-1.webp 1x, /img/studia-rutube/slides/slide-1@2x.webp 2x" },
@@ -336,6 +422,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Студия ТНТ",
 		titleHtml: "Студия ТНТ",
 		category: "Декор",
+		breadcrumbCategory: "Декор",
+		breadcrumbTitle: "Студия ТНТ",
+		mainClass: "studia-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/studia/slides/slide-1.webp", srcSet: "/img/studia/slides/slide-1.webp 1x, /img/studia/slides/slide-1@2x.webp 2x" },
@@ -348,6 +437,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Стендап рулетка ТНТ",
 		titleHtml: "Стендап рулетка ТНТ",
 		category: "Проектирование",
+		breadcrumbCategory: "Проектирование",
+		breadcrumbTitle: "Стендап рулетка ТНТ",
+		mainClass: "house-riverclub-main",
 		pagination: false,
 		slides: [
 			{ image: "/img/tnt-ruletka/slides/slide-01.webp", srcSet: "/img/tnt-ruletka/slides/slide-01.webp 1x, /img/tnt-ruletka/slides/slide-01@2x.webp 2x" },
@@ -358,6 +450,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		title: "Реконструкция Тюменской областной Филармонии",
 		titleHtml: "Реконструкция Тюменской областной Филармонии",
 		category: "Архитектура",
+		breadcrumbCategory: "Архитектура",
+		breadcrumbTitle: "Тюменская областная Филармония",
+		mainClass: "tumen-filarmonia-main",
 		pagination: true,
 		slides: [
 			{ image: "/img/tumen-filarmonia/slides/slide-1.webp", srcSet: "/img/tumen-filarmonia/slides/slide-1.webp 1x, /img/tumen-filarmonia/slides/slide-1@2x.webp 2x" },

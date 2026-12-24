@@ -1,97 +1,56 @@
 .russkij-shef-item-1 {
-  max-width: 1160px;
-  height: 695px;
-
-  background-image: url("/img/russkij-shef/pic-01.webp");
-  @include mediaBg() {
-    background-image: url("/img/russkij-shef/pic-01@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 569px;
-  }
-
-  @include mobile {
-    width: 372px !important;
-    height: 285px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 304px !important;
-    height: 231px;
-  }
+  @include project-item(
+    $image: "/img/russkij-shef/pic-01.webp",
+    $image-2x: "/img/russkij-shef/pic-01@2x.webp",
+    $height: 695px,
+    $max-width: 1160px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 372px,
+    $mobile-height: 285px,
+    $xs-width: 304px,
+    $xs-height: 231px
+  );
 }
-
 .russkij-shef-item-2 {
-  max-width: 1160px;
-  height: 540px;
-
-  background-image: url("/img/russkij-shef/pic-02.webp");
-  @include mediaBg() {
-    background-image: url("/img/russkij-shef/pic-02@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 569px;
-  }
-
-  @include mobile {
-    width: 372px !important;
-    height: 285px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 304px !important;
-    height: 231px;
-  }
-
+  @include project-item(
+    $image: "/img/russkij-shef/pic-02.webp",
+    $image-2x: "/img/russkij-shef/pic-02@2x.webp",
+    $height: 540px,
+    $max-width: 1160px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 372px,
+    $mobile-height: 285px,
+    $xs-width: 304px,
+    $xs-height: 231px
+  );
 }
-
 .russkij-shef-item-3 {
-  max-width: 1160px;
-  height: 695px;
-
-  background-image: url("/img/russkij-shef/pic-03.webp");
-  @include mediaBg() {
-    background-image: url("/img/russkij-shef/pic-03@2x.webp");
-  }
-
-  @include tablet {
-    width: 768px !important;
-    height: 569px;
-  }
-
-  @include mobile {
-    width: 372px !important;
-    height: 285px;
-  }
-
-  @include mobile-serpuxov-xs {
-    width: 304px !important;
-    height: 231px;
-  }
+  @include project-item(
+    $image: "/img/russkij-shef/pic-03.webp",
+    $image-2x: "/img/russkij-shef/pic-03@2x.webp",
+    $height: 695px,
+    $max-width: 1160px,
+    $tablet-width: 768px,
+    $tablet-height: 569px,
+    $mobile-width: 372px,
+    $mobile-height: 285px,
+    $xs-width: 304px,
+    $xs-height: 231px
+  );
 }
-
 .russkij-shef-item-4 {
-  width: 588px !important;
-  height: 747px;
-  background-image: url("/img/baza-otdyha/pic-04.webp");
-  @include mediaBg() {
-    background-image: url("/img/baza-otdyha/pic-04@2x.webp");
-  }
-
-  @include tablet {
-    width: 378px !important;
-    height: 511px;
-  }
-  @include mobile {
-    width: 184px !important;
-    height: 249px;
-  }
-  @include mobile-serpuxov-xs {
-    width: 150px !important;
-    height: 186px;
-  }
+  @include project-item(
+    $image: "/img/baza-otdyha/pic-04.webp",
+    $image-2x: "/img/baza-otdyha/pic-04@2x.webp",
+    $height: 747px,
+    $width: 588px,
+    $tablet-width: 378px,
+    $tablet-height: 511px,
+    $mobile-width: 184px,
+    $mobile-height: 249px,
+    $xs-width: 150px,
+    $xs-height: 186px
+  );
 }
