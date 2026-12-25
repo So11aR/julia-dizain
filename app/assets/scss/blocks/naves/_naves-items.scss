@@ -1,91 +1,84 @@
 .naves-item-1 {
   @include project-item(
-    $image: "/img/naves/pic-01.webp",
-    $image-2x: "/img/naves/pic-01@2x.webp",
     $height: 770px,
     $tablet-width: 768px,
     $tablet-height: 569px,
     $mobile-width: 370px,
     $mobile-height: 285px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .naves-item-2 {
   @include project-item(
-    $image: "/img/naves/pic-02.webp",
-    $image-2x: "/img/naves/pic-02@2x.webp",
     $height: 770px,
     $tablet-width: 768px,
     $tablet-height: 569px,
     $mobile-width: 370px,
     $mobile-height: 285px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .naves-item-3 {
   @include project-item(
-    $image: "/img/naves/pic-03.webp",
-    $image-2x: "/img/naves/pic-03@2x.webp",
     $height: 770px,
     $tablet-width: 768px,
     $tablet-height: 569px,
     $mobile-width: 370px,
     $mobile-height: 285px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .naves-item-4 {
   @include project-item(
-    $image: "/img/naves/pic-04.webp",
-    $image-2x: "/img/naves/pic-04@2x.webp",
     $height: 770px,
     $tablet-width: 768px,
     $tablet-height: 569px,
     $mobile-width: 370px,
     $mobile-height: 285px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .naves-item-5 {
   @include project-item(
-    $image: "/img/naves/pic-05.webp",
-    $image-2x: "/img/naves/pic-05@2x.webp",
     $height: 770px,
     $tablet-width: 768px,
     $tablet-height: 569px,
     $mobile-width: 370px,
     $mobile-height: 285px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .naves-item-6 {
   @include project-item(
-    $image: "/img/naves/pic-06.webp",
-    $image-2x: "/img/naves/pic-06@2x.webp",
     $height: 770px,
     $tablet-width: 768px,
     $tablet-height: 569px,
     $mobile-width: 370px,
     $mobile-height: 285px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .naves-item-7 {
   @include project-item(
-    $image: "/img/naves/pic-07.webp",
-    $image-2x: "/img/naves/pic-07@2x.webp",
     $height: 770px,
     $tablet-width: 768px,
     $tablet-height: 569px,
     $mobile-width: 370px,
     $mobile-height: 285px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }

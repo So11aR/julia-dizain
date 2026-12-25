@@ -58,6 +58,7 @@ onBeforeUnmount(() => {
 							<img
 								:src="slide.image"
 								:srcset="slide.srcSet"
+								:sizes="slide.sizes"
 								:width="slide.width"
 								:height="slide.height"
 								:loading="index === 0 ? 'eager' : 'lazy'"
