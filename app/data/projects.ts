@@ -402,7 +402,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/stadion-iskra/slides/slide-01.webp", srcSet: "/img/stadion-iskra/slides/slide-01.webp 1x, /img/stadion-iskra/slides/slide-01@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/stadion-iskra/slides/slide-01.webp", srcSet: "/img/stadion-iskra/slides/slide-01-640.webp 640w, /img/stadion-iskra/slides/slide-01-960.webp 960w, /img/stadion-iskra/slides/slide-01-1280.webp 1280w, /img/stadion-iskra/slides/slide-01.webp 1920w, /img/stadion-iskra/slides/slide-01-2880.webp 2880w, /img/stadion-iskra/slides/slide-01@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
 		],
 	},
 	"studia-rutube": {
