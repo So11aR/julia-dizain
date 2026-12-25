@@ -1,7 +1,5 @@
 .magadan-item-1 {
   @include project-item(
-    $image: "/img/magadan/pic-01.webp",
-    $image-2x: "/img/magadan/pic-01@2x.webp",
     $height: 396px,
     $width: 544px,
     $tablet-width: 772px,
@@ -10,89 +8,88 @@
     $mobile-width: 370px,
     $mobile-height: 284px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
+
+  @include tablet {
+    img {
+      object-fit: contain;
+    }
+  }
 }
 .magadan-item-2 {
   @include project-item(
-    $image: "/img/magadan/pic-02.webp",
-    $image-2x: "/img/magadan/pic-02@2x.webp",
     $height: 845px,
     $tablet-width: 772px,
     $tablet-height: 591px,
     $mobile-width: 370px,
     $mobile-height: 284px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .magadan-item-3 {
   @include project-item(
-    $image: "/img/magadan/pic-03.webp",
-    $image-2x: "/img/magadan/pic-03@2x.webp",
     $height: 410px,
     $tablet-width: 772px,
     $tablet-height: 591px,
     $mobile-width: 370px,
     $mobile-height: 284px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .magadan-item-4 {
   @include project-item(
-    $image: "/img/magadan/pic-04.webp",
-    $image-2x: "/img/magadan/pic-04@2x.webp",
     $height: 410px,
     $tablet-display: none,
     $mobile-width: 378px,
     $mobile-height: 285px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .magadan-item-5 {
   @include project-item(
-    $image: "/img/magadan/pic-05.webp",
-    $image-2x: "/img/magadan/pic-05@2x.webp",
     $height: 894px,
     $tablet-width: 772px,
     $tablet-height: 594px,
     $mobile-width: 370px,
     $mobile-height: 284px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .magadan-item-6 {
   @include project-item(
-    $image: "/img/magadan/pic-06.webp",
-    $image-2x: "/img/magadan/pic-06@2x.webp",
     $height: 894px,
     $tablet-width: 772px,
     $tablet-height: 594px,
     $mobile-width: 370px,
     $mobile-height: 284px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .magadan-item-7 {
   @include project-item(
-    $image: "/img/magadan/pic-07.webp",
-    $image-2x: "/img/magadan/pic-07@2x.webp",
     $height: 494px,
     $tablet-display: none,
     $mobile-width: 370px,
     $mobile-height: 284px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .magadan-item-8 {
   @include project-item(
-    $image: "/img/magadan/pic-08.webp",
-    $image-2x: "/img/magadan/pic-08@2x.webp",
     $height: 544px,
     $width: 473px,
     $tablet-width: 378px,
@@ -100,13 +97,12 @@
     $mobile-width: 178px,
     $mobile-height: 249px,
     $xs-width: 150px,
-    $xs-height: 186px
+    $xs-height: 186px,
+    $background: false
   );
 }
 .magadan-item-9 {
   @include project-item(
-    $image: "/img/magadan/pic-09.webp",
-    $image-2x: "/img/magadan/pic-09@2x.webp",
     $height: 1066px,
     $width: 656px,
     $tablet-width: 378px,
@@ -114,45 +110,43 @@
     $mobile-width: 178px,
     $mobile-height: 249px,
     $xs-width: 150px,
-    $xs-height: 186px
+    $xs-height: 186px,
+    $background: false
   );
 }
 .magadan-item-10 {
   @include project-item(
-    $image: "/img/magadan/pic-10.webp",
-    $image-2x: "/img/magadan/pic-10@2x.webp",
     $height: 894px,
     $tablet-width: 772px,
     $tablet-height: 594px,
     $mobile-width: 370px,
     $mobile-height: 284px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .magadan-item-11 {
   @include project-item(
-    $image: "/img/magadan/pic-11.webp",
-    $image-2x: "/img/magadan/pic-11@2x.webp",
     $height: 894px,
     $tablet-width: 772px,
     $tablet-height: 594px,
     $mobile-width: 370px,
     $mobile-height: 284px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }
 .magadan-item-12 {
   @include project-item(
-    $image: "/img/magadan/pic-12.webp",
-    $image-2x: "/img/magadan/pic-12@2x.webp",
     $height: 894px,
     $tablet-width: 772px,
     $tablet-height: 594px,
     $mobile-width: 370px,
     $mobile-height: 284px,
     $xs-width: 313px,
-    $xs-height: 231px
+    $xs-height: 231px,
+    $background: false
   );
 }

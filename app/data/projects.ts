@@ -1,6 +1,7 @@
 export interface ProjectSlide {
 	image: string
 	srcSet?: string
+	sizes?: string
 	width: number
 	height: number
 }
@@ -220,10 +221,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "magadan-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/magadan/slides/slide-1.webp", srcSet: "/img/magadan/slides/slide-1.webp 1x, /img/magadan/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
-			{ image: "/img/magadan/slides/slide-2.webp", srcSet: "/img/magadan/slides/slide-2.webp 1x, /img/magadan/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
-			{ image: "/img/magadan/slides/slide-3.webp", srcSet: "/img/magadan/slides/slide-3.webp 1x, /img/magadan/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
-			{ image: "/img/magadan/slides/slide-4.webp", srcSet: "/img/magadan/slides/slide-4.webp 1x, /img/magadan/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/magadan/slides/slide-1.webp", srcSet: "/img/magadan/slides/slide-1-640.webp 640w, /img/magadan/slides/slide-1-960.webp 960w, /img/magadan/slides/slide-1-1280.webp 1280w, /img/magadan/slides/slide-1.webp 1920w, /img/magadan/slides/slide-1-2880.webp 2880w, /img/magadan/slides/slide-1@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
+			{ image: "/img/magadan/slides/slide-2.webp", srcSet: "/img/magadan/slides/slide-2-640.webp 640w, /img/magadan/slides/slide-2-960.webp 960w, /img/magadan/slides/slide-2-1280.webp 1280w, /img/magadan/slides/slide-2.webp 1920w, /img/magadan/slides/slide-2-2880.webp 2880w, /img/magadan/slides/slide-2@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
+			{ image: "/img/magadan/slides/slide-3.webp", srcSet: "/img/magadan/slides/slide-3-640.webp 640w, /img/magadan/slides/slide-3-960.webp 960w, /img/magadan/slides/slide-3-1280.webp 1280w, /img/magadan/slides/slide-3.webp 1920w, /img/magadan/slides/slide-3-2880.webp 2880w, /img/magadan/slides/slide-3@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
+			{ image: "/img/magadan/slides/slide-4.webp", srcSet: "/img/magadan/slides/slide-4-640.webp 640w, /img/magadan/slides/slide-4-960.webp 960w, /img/magadan/slides/slide-4-1280.webp 1280w, /img/magadan/slides/slide-4.webp 1920w, /img/magadan/slides/slide-4-2880.webp 2880w, /img/magadan/slides/slide-4@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
 		],
 	},
 	"masterskaya": {
@@ -280,10 +281,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "naves-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/naves/slides/slide-1.webp", srcSet: "/img/naves/slides/slide-1.webp 1x, /img/naves/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
-			{ image: "/img/naves/slides/slide-2.webp", srcSet: "/img/naves/slides/slide-2.webp 1x, /img/naves/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
-			{ image: "/img/naves/slides/slide-3.webp", srcSet: "/img/naves/slides/slide-3.webp 1x, /img/naves/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
-			{ image: "/img/naves/slides/slide-4.webp", srcSet: "/img/naves/slides/slide-4.webp 1x, /img/naves/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/naves/slides/slide-1.webp", srcSet: "/img/naves/slides/slide-1-640.webp 640w, /img/naves/slides/slide-1-960.webp 960w, /img/naves/slides/slide-1-1280.webp 1280w, /img/naves/slides/slide-1.webp 1920w, /img/naves/slides/slide-1-2880.webp 2880w, /img/naves/slides/slide-1@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
+			{ image: "/img/naves/slides/slide-2.webp", srcSet: "/img/naves/slides/slide-2-640.webp 640w, /img/naves/slides/slide-2-960.webp 960w, /img/naves/slides/slide-2-1280.webp 1280w, /img/naves/slides/slide-2.webp 1920w, /img/naves/slides/slide-2-2880.webp 2880w, /img/naves/slides/slide-2@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
+			{ image: "/img/naves/slides/slide-3.webp", srcSet: "/img/naves/slides/slide-3-640.webp 640w, /img/naves/slides/slide-3-960.webp 960w, /img/naves/slides/slide-3-1280.webp 1280w, /img/naves/slides/slide-3.webp 1920w, /img/naves/slides/slide-3-2880.webp 2880w, /img/naves/slides/slide-3@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
+			{ image: "/img/naves/slides/slide-4.webp", srcSet: "/img/naves/slides/slide-4-640.webp 640w, /img/naves/slides/slide-4-960.webp 960w, /img/naves/slides/slide-4-1280.webp 1280w, /img/naves/slides/slide-4.webp 1920w, /img/naves/slides/slide-4-2880.webp 2880w, /img/naves/slides/slide-4@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
 		],
 	},
 	"obi": {
@@ -401,7 +402,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/stadion-iskra/slides/slide-01.webp", srcSet: "/img/stadion-iskra/slides/slide-01.webp 1x, /img/stadion-iskra/slides/slide-01@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/stadion-iskra/slides/slide-01.webp", srcSet: "/img/stadion-iskra/slides/slide-01-640.webp 640w, /img/stadion-iskra/slides/slide-01-960.webp 960w, /img/stadion-iskra/slides/slide-01-1280.webp 1280w, /img/stadion-iskra/slides/slide-01.webp 1920w, /img/stadion-iskra/slides/slide-01-2880.webp 2880w, /img/stadion-iskra/slides/slide-01@2x.webp 3840w", sizes: "100vw", width: 1920, height: 842 },
 		],
 	},
 	"studia-rutube": {

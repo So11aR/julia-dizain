@@ -1,7 +1,7 @@
 @mixin project-item(
-  $image,
-  $image-2x,
-  $height,
+  $image: null,
+  $image-2x: null,
+  $height: null,
   $width: null,
   $max-width: null,
   $tablet-width: null,
@@ -14,7 +14,8 @@
   $mobile-width: null,
   $mobile-height: null,
   $xs-width: null,
-  $xs-height: null
+  $xs-height: null,
+  $background: true
 ) {
   @if $width != null {
     width: $width;
@@ -23,9 +24,11 @@
     max-width: $max-width;
   }
   height: $height;
-  background-image: url("#{$image}");
-  @include mediaBg() {
-    background-image: url("#{$image-2x}");
+  @if $background {
+    background-image: url("#{$image}");
+    @include mediaBg() {
+      background-image: url("#{$image-2x}");
+    }
   }
 
   @if $tablet-display != null or $tablet-width != null or $tablet-height != null or $tablet-margin-top != null or $tablet-background-size != null or $tablet-image != null {
@@ -45,7 +48,7 @@
       @if $tablet-background-size != null {
         background-size: $tablet-background-size;
       }
-      @if $tablet-image != null {
+      @if $background and $tablet-image != null {
         background-image: url("#{$tablet-image}");
         @include mediaBg() {
           background-image: url("#{$tablet-image-2x}");
