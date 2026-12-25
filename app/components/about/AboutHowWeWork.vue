@@ -9,16 +9,23 @@
 				</p>
 
 				<div class="how-we-work__image-wrapper image-wrapper-top">
-					<picture>
-						<img src="/img/page-about/how-we-work-01.webp" alt="" />
-					</picture>
-					<picture>
-						<img
-							src="/img/page-about/how-we-work-02.webp"
-							class="hide-image-how-we-work"
-							alt=""
-						/>
-					</picture>
+					<img
+						src="/img/page-about/how-we-work-01.webp"
+						width="260"
+						height="336"
+						loading="lazy"
+						decoding="async"
+						alt=""
+					/>
+					<img
+						src="/img/page-about/how-we-work-02.webp"
+						class="hide-image-how-we-work"
+						width="260"
+						height="336"
+						loading="lazy"
+						decoding="async"
+						alt=""
+					/>
 				</div>
 			</div>
 		</div>
@@ -32,16 +39,23 @@
 					</p>
 
 					<div class="how-we-work__image-wrapper image-wrapper-bot">
-						<picture>
-							<img
-								src="/img/page-about/how-we-work-03.webp"
-								class="hide-image-how-we-work"
-								alt=""
-							/>
-						</picture>
-						<picture>
-							<img src="/img/page-about/how-we-work-04.webp" alt="" />
-						</picture>
+						<img
+							src="/img/page-about/how-we-work-03.webp"
+							class="hide-image-how-we-work"
+							width="260"
+							height="325"
+							loading="lazy"
+							decoding="async"
+							alt=""
+						/>
+						<img
+							src="/img/page-about/how-we-work-04.webp"
+							width="260"
+							height="325"
+							loading="lazy"
+							decoding="async"
+							alt=""
+						/>
 					</div>
 				</div>
 

@@ -6,9 +6,14 @@ defineProps<{ project: ProjectPreview }>()
 
 <template>
 	<NuxtLink :to="`/projects/${project.slug}`" class="project-card">
-		<picture>
-			<img :src="project.image" :alt="project.title" />
-		</picture>
+		<img
+			:src="project.image"
+			:alt="project.title"
+			width="382"
+			height="362"
+			loading="lazy"
+			decoding="async"
+		/>
 		<span class="project-card__text">{{ project.title }}</span>
 	</NuxtLink>
 </template>

@@ -2,16 +2,57 @@
 import { certificates, education } from '~/data/about'
 
 const gallerySelector = '[data-fancybox="certificates"]'
+let fancyboxModule: Promise<typeof import('@fancyapps/ui/dist/fancybox/fancybox.esm.js')> | null = null
 
-onMounted(async () => {
-	const { Fancybox } = await import('@fancyapps/ui')
-	Fancybox.bind(gallerySelector, {})
-})
+function loadFancybox() {
+	if (!fancyboxModule) {
+		fancyboxModule = Promise.all([
+			import('@fancyapps/ui/dist/fancybox/fancybox.css'),
+			import('@fancyapps/ui/dist/fancybox/fancybox.esm.js'),
+		])
+			.then(([, module]) => module)
+			.catch((error) => {
+				fancyboxModule = null
+				throw error
+			})
+	}
+	return fancyboxModule
+}
 
-onBeforeUnmount(async () => {
-	const { Fancybox } = await import('@fancyapps/ui')
-	Fancybox.unbind(gallerySelector)
-	Fancybox.close()
+async function onGalleryClick(event: MouseEvent) {
+	if (
+		event.defaultPrevented ||
+		event.button !== 0 ||
+		event.metaKey ||
+		event.ctrlKey ||
+		event.shiftKey ||
+		event.altKey
+	) {
+		return
+	}
+
+	const target = event.target as Element | null
+	const link = target?.closest<HTMLAnchorElement>(gallerySelector)
+	const wrapper = link?.closest<HTMLElement>('.certificates-wrapper')
+	if (!link || !wrapper) return
+
+	event.preventDefault()
+
+	const links = Array.from(wrapper.querySelectorAll<HTMLAnchorElement>(gallerySelector))
+
+	try {
+		const { Fancybox } = await loadFancybox()
+		Fancybox.fromNodes(links, {
+			startIndex: Math.max(links.indexOf(link), 0),
+		})
+	} catch (error) {
+		console.error(error)
+		window.location.assign(link.href)
+	}
+}
+
+onBeforeUnmount(() => {
+	fancyboxModule?.then(({ Fancybox }) => Fancybox.close()).catch(() => {})
 })
 </script>
 
@@ -36,7 +77,7 @@ onBeforeUnmount(async () => {
 				<span>Сертификаты</span>
 			</h2>
 
-			<div class="certificates-wrapper">
+			<div class="certificates-wrapper" @click="onGalleryClick">
 				<a
 					v-for="certificate in certificates"
 					:key="certificate.src"
@@ -46,13 +87,14 @@ onBeforeUnmount(async () => {
 					:data-caption="certificate.caption"
 					:style="certificate.bordered ? { border: '1px solid #aaa' } : undefined"
 				>
-					<picture>
-						<img
-							:src="certificate.src"
-							:width="certificate.width"
-							alt="Сертификат"
-						/>
-					</picture>
+					<img
+						:src="certificate.src"
+						:width="certificate.width"
+						:height="certificate.height"
+						loading="lazy"
+						decoding="async"
+						:alt="certificate.caption ? `Сертификат — ${certificate.caption}` : 'Сертификат'"
+					/>
 				</a>
 			</div>
 		</div>

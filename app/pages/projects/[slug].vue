@@ -24,21 +24,13 @@ const seoDescription = computed(() => {
 	if (!project.value) return ''
 	const parts = [project.value.title]
 	if (project.value.category) parts.push(`Направление: ${project.value.category}`)
-	parts.push('Портфолио архитектурного бюро Юлии Солнцевой.')
+	parts.push('Портфолио архитектурного бюро Юлии Солнцевой')
 	return parts.join('. ') + '.'
 })
 
-useSeoMeta({
+usePageSeo({
 	title: seoTitle,
 	description: seoDescription,
-	ogTitle: seoTitle,
-	ogDescription: seoDescription,
-	ogType: 'website',
-	ogSiteName: 'Юлия Солнцева — архитектурное бюро',
-	ogLocale: 'ru_RU',
-	twitterCard: 'summary_large_image',
-	twitterTitle: seoTitle,
-	twitterDescription: seoDescription,
 })
 
 function onContentClick(event: MouseEvent) {
@@ -71,7 +63,6 @@ function onContentClick(event: MouseEvent) {
 					<ProjectBreadcrumbs
 						:category="project.breadcrumbCategory"
 						:title="project.breadcrumbTitle"
-						:tablet-arrow-in-picture="project.breadcrumbTabletArrowInPicture ?? true"
 					/>
 					<div v-html="content"></div>
 				</div>

@@ -20,12 +20,22 @@ const benefits = [
 		<div class="container">
 			<div class="main-working-us__blocks-holder">
 				<div class="working-left">
-					<picture>
-						<img src="/img/projects/main-working-us-vertical-01.webp" alt="" />
-					</picture>
-					<picture>
-						<img src="/img/projects/main-working-us-vertical-02.webp" alt="" />
-					</picture>
+					<img
+						src="/img/projects/main-working-us-vertical-01.webp"
+						alt=""
+						width="260"
+						height="684"
+						loading="lazy"
+						decoding="async"
+					/>
+					<img
+						src="/img/projects/main-working-us-vertical-02.webp"
+						alt=""
+						width="260"
+						height="529"
+						loading="lazy"
+						decoding="async"
+					/>
 				</div>
 
 				<div class="working-right">

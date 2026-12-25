@@ -45,13 +45,15 @@ const stages = [
 					</p>
 				</div>
 
-				<picture>
-					<img
-						src="/img/pages-work-steps/half-logo-right.webp"
-						alt=""
-						class="purchace-stages__abs-img"
-					/>
-				</picture>
+				<img
+					src="/img/pages-work-steps/half-logo-right.webp"
+					alt=""
+					width="100"
+					height="298"
+					loading="lazy"
+					decoding="async"
+					class="purchace-stages__abs-img"
+				/>
 			</div>
 		</div>
 	</section>

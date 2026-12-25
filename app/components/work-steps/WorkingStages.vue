@@ -10,13 +10,15 @@ import { workingStages } from '~/data/workSteps'
 			</h2>
 
 			<div class="working-stages-wrapper">
-				<picture>
-					<img
-						src="/img/pages-work-steps/big-logo-working-stages.webp"
-						alt=""
-						class="working-stages-absolute-img"
-					/>
-				</picture>
+				<img
+					src="/img/pages-work-steps/big-logo-working-stages.webp"
+					alt=""
+					width="570"
+					height="840"
+					loading="lazy"
+					decoding="async"
+					class="working-stages-absolute-img"
+				/>
 
 				<div class="working-stages-wrapper__block">
 					<div

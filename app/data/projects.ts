@@ -1,6 +1,8 @@
 export interface ProjectSlide {
 	image: string
 	srcSet?: string
+	width: number
+	height: number
 }
 
 export interface ProjectPageData {
@@ -10,7 +12,6 @@ export interface ProjectPageData {
 	category: string
 	breadcrumbCategory: string
 	breadcrumbTitle: string
-	breadcrumbTabletArrowInPicture?: boolean
 	mainClass: string
 	pagination: boolean
 	slides: ProjectSlide[]
@@ -27,10 +28,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "avtosalon-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/avtosalon/slides/slide-1.webp", srcSet: "/img/avtosalon/slides/slide-1.webp 1x, /img/avtosalon/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/avtosalon/slides/slide-2.webp", srcSet: "/img/avtosalon/slides/slide-2.webp 1x, /img/avtosalon/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/avtosalon/slides/slide-3.webp", srcSet: "/img/avtosalon/slides/slide-3.webp 1x, /img/avtosalon/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/avtosalon/slides/slide-4.webp", srcSet: "/img/avtosalon/slides/slide-4.webp 1x, /img/avtosalon/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/avtosalon/slides/slide-1.webp", srcSet: "/img/avtosalon/slides/slide-1.webp 1x, /img/avtosalon/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/avtosalon/slides/slide-2.webp", srcSet: "/img/avtosalon/slides/slide-2.webp 1x, /img/avtosalon/slides/slide-2@2x.webp 2x", width: 1920, height: 814 },
+			{ image: "/img/avtosalon/slides/slide-3.webp", srcSet: "/img/avtosalon/slides/slide-3.webp 1x, /img/avtosalon/slides/slide-3@2x.webp 2x", width: 1920, height: 814 },
+			{ image: "/img/avtosalon/slides/slide-4.webp", srcSet: "/img/avtosalon/slides/slide-4.webp 1x, /img/avtosalon/slides/slide-4@2x.webp 2x", width: 1920, height: 814 },
 		],
 	},
 	"baza-otdyha": {
@@ -43,8 +44,8 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "baza-otdyha-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/baza-otdyha/slides/slide-1.webp", srcSet: "/img/baza-otdyha/slides/slide-1.webp 1x, /img/baza-otdyha/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/baza-otdyha/slides/slide-2.webp", srcSet: "/img/baza-otdyha/slides/slide-2.webp 1x, /img/baza-otdyha/slides/slide-2@2x.webp 2x" },
+			{ image: "/img/baza-otdyha/slides/slide-1.webp", srcSet: "/img/baza-otdyha/slides/slide-1.webp 1x, /img/baza-otdyha/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/baza-otdyha/slides/slide-2.webp", srcSet: "/img/baza-otdyha/slides/slide-2.webp 1x, /img/baza-otdyha/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"belgrad-guests": {
@@ -57,10 +58,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "belgrad-guests-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/belgrad-guests/slides/slide-1.webp", srcSet: "/img/belgrad-guests/slides/slide-1.webp 1x, /img/belgrad-guests/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/belgrad-guests/slides/slide-2.webp", srcSet: "/img/belgrad-guests/slides/slide-2.webp 1x, /img/belgrad-guests/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/belgrad-guests/slides/slide-3.webp", srcSet: "/img/belgrad-guests/slides/slide-3.webp 1x, /img/belgrad-guests/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/belgrad-guests/slides/slide-4.webp", srcSet: "/img/belgrad-guests/slides/slide-4.webp 1x, /img/belgrad-guests/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/belgrad-guests/slides/slide-1.webp", srcSet: "/img/belgrad-guests/slides/slide-1.webp 1x, /img/belgrad-guests/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/belgrad-guests/slides/slide-2.webp", srcSet: "/img/belgrad-guests/slides/slide-2.webp 1x, /img/belgrad-guests/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/belgrad-guests/slides/slide-3.webp", srcSet: "/img/belgrad-guests/slides/slide-3.webp 1x, /img/belgrad-guests/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/belgrad-guests/slides/slide-4.webp", srcSet: "/img/belgrad-guests/slides/slide-4.webp 1x, /img/belgrad-guests/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"bitva-robotov": {
@@ -73,7 +74,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "rus-vyzov",
 		pagination: false,
 		slides: [
-			{ image: "/img/bitva-robotov/slides/slide-1.webp", srcSet: "/img/bitva-robotov/slides/slide-1.webp 1x, /img/bitva-robotov/slides/slide-1@2x.webp 2x" },
+			{ image: "/img/bitva-robotov/slides/slide-1.webp", srcSet: "/img/bitva-robotov/slides/slide-1.webp 1x, /img/bitva-robotov/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"dressing-rooms": {
@@ -86,7 +87,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "magadan-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/dressing-rooms/slides/slide-1.webp", srcSet: "/img/dressing-rooms/slides/slide-1.webp 1x, /img/dressing-rooms/slides/slide-1@2x.webp 2x" },
+			{ image: "/img/dressing-rooms/slides/slide-1.webp", srcSet: "/img/dressing-rooms/slides/slide-1.webp 1x, /img/dressing-rooms/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"festival-molodezhi": {
@@ -99,7 +100,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/festival-molodezhi/slides/slide-1.webp", srcSet: "/img/festival-molodezhi/slides/slide-1.webp 1x, /img/festival-molodezhi/slides/slide-1@2x.webp 2x" },
+			{ image: "/img/festival-molodezhi/slides/slide-1.webp", srcSet: "/img/festival-molodezhi/slides/slide-1.webp 1x, /img/festival-molodezhi/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"game": {
@@ -112,7 +113,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "game-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/game/slides/slide-01.webp", srcSet: "/img/game/slides/slide-01.webp 1x, /img/game/slides/slide-01@2x.webp 2x" },
+			{ image: "/img/game/slides/slide-01.webp", srcSet: "/img/game/slides/slide-01.webp 1x, /img/game/slides/slide-01@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"gk-sedmoe-nebo": {
@@ -125,10 +126,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "gk-nebo-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/gk-nebo/slides/slide-1.webp", srcSet: "/img/gk-nebo/slides/slide-1.webp 1x, /img/gk-nebo/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/gk-nebo/slides/slide-2.webp", srcSet: "/img/gk-nebo/slides/slide-2.webp 1x, /img/gk-nebo/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/gk-nebo/slides/slide-3.webp", srcSet: "/img/gk-nebo/slides/slide-3.webp 1x, /img/gk-nebo/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/gk-nebo/slides/slide-4.webp", srcSet: "/img/gk-nebo/slides/slide-4.webp 1x, /img/gk-nebo/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/gk-nebo/slides/slide-1.webp", srcSet: "/img/gk-nebo/slides/slide-1.webp 1x, /img/gk-nebo/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/gk-nebo/slides/slide-2.webp", srcSet: "/img/gk-nebo/slides/slide-2.webp 1x, /img/gk-nebo/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/gk-nebo/slides/slide-3.webp", srcSet: "/img/gk-nebo/slides/slide-3.webp 1x, /img/gk-nebo/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/gk-nebo/slides/slide-4.webp", srcSet: "/img/gk-nebo/slides/slide-4.webp 1x, /img/gk-nebo/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"guest-house-riverclub": {
@@ -141,10 +142,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "riverclub-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/river-club-guest/slides/slide-1.webp", srcSet: "/img/river-club-guest/slides/slide-1.webp 1x, /img/river-club-guest/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/river-club-guest/slides/slide-2.webp", srcSet: "/img/river-club-guest/slides/slide-2.webp 1x, /img/river-club-guest/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/river-club-guest/slides/slide-3.webp", srcSet: "/img/river-club-guest/slides/slide-3.webp 1x, /img/river-club-guest/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/river-club-guest/slides/slide-4.webp", srcSet: "/img/river-club-guest/slides/slide-4.webp 1x, /img/river-club-guest/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/river-club-guest/slides/slide-1.webp", srcSet: "/img/river-club-guest/slides/slide-1.webp 1x, /img/river-club-guest/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/river-club-guest/slides/slide-2.webp", srcSet: "/img/river-club-guest/slides/slide-2.webp 1x, /img/river-club-guest/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/river-club-guest/slides/slide-3.webp", srcSet: "/img/river-club-guest/slides/slide-3.webp 1x, /img/river-club-guest/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/river-club-guest/slides/slide-4.webp", srcSet: "/img/river-club-guest/slides/slide-4.webp 1x, /img/river-club-guest/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"house-riverclub": {
@@ -157,10 +158,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "house-riverclub-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/house-riverclub/slides/slide-1.webp", srcSet: "/img/house-riverclub/slides/slide-1.webp 1x, /img/house-riverclub/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/house-riverclub/slides/slide-2.webp", srcSet: "/img/house-riverclub/slides/slide-2.webp 1x, /img/house-riverclub/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/house-riverclub/slides/slide-3.webp", srcSet: "/img/house-riverclub/slides/slide-3.webp 1x, /img/house-riverclub/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/house-riverclub/slides/slide-4.webp", srcSet: "/img/house-riverclub/slides/slide-4.webp 1x, /img/house-riverclub/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/house-riverclub/slides/slide-1.webp", srcSet: "/img/house-riverclub/slides/slide-1.webp 1x, /img/house-riverclub/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/house-riverclub/slides/slide-2.webp", srcSet: "/img/house-riverclub/slides/slide-2.webp 1x, /img/house-riverclub/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/house-riverclub/slides/slide-3.webp", srcSet: "/img/house-riverclub/slides/slide-3.webp 1x, /img/house-riverclub/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/house-riverclub/slides/slide-4.webp", srcSet: "/img/house-riverclub/slides/slide-4.webp 1x, /img/house-riverclub/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"klaster": {
@@ -173,9 +174,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "klaster-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/klaster/slides/slide-1.webp", srcSet: "/img/klaster/slides/slide-1.webp 1x, /img/klaster/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/klaster/slides/slide-2.webp", srcSet: "/img/klaster/slides/slide-2.webp 1x, /img/klaster/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/klaster/slides/slide-3.webp", srcSet: "/img/klaster/slides/slide-3.webp 1x, /img/klaster/slides/slide-3@2x.webp 2x" },
+			{ image: "/img/klaster/slides/slide-1.webp", srcSet: "/img/klaster/slides/slide-1.webp 1x, /img/klaster/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/klaster/slides/slide-2.webp", srcSet: "/img/klaster/slides/slide-2.webp 1x, /img/klaster/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/klaster/slides/slide-3.webp", srcSet: "/img/klaster/slides/slide-3.webp 1x, /img/klaster/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"koncepciya-otelya-v-hibinah": {
@@ -188,9 +189,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "klaster-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/koncepciya-otelya-v-hibinah/slides/slide-01.webp", srcSet: "/img/koncepciya-otelya-v-hibinah/slides/slide-01.webp 1x, /img/koncepciya-otelya-v-hibinah/slides/slide-01@2x.webp 2x" },
-			{ image: "/img/koncepciya-otelya-v-hibinah/slides/slide-02.webp", srcSet: "/img/koncepciya-otelya-v-hibinah/slides/slide-02.webp 1x, /img/koncepciya-otelya-v-hibinah/slides/slide-02@2x.webp 2x" },
-			{ image: "/img/koncepciya-otelya-v-hibinah/slides/slide-03.webp", srcSet: "/img/koncepciya-otelya-v-hibinah/slides/slide-03.webp 1x, /img/koncepciya-otelya-v-hibinah/slides/slide-03@2x.webp 2x" },
+			{ image: "/img/koncepciya-otelya-v-hibinah/slides/slide-01.webp", srcSet: "/img/koncepciya-otelya-v-hibinah/slides/slide-01.webp 1x, /img/koncepciya-otelya-v-hibinah/slides/slide-01@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/koncepciya-otelya-v-hibinah/slides/slide-02.webp", srcSet: "/img/koncepciya-otelya-v-hibinah/slides/slide-02.webp 1x, /img/koncepciya-otelya-v-hibinah/slides/slide-02@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/koncepciya-otelya-v-hibinah/slides/slide-03.webp", srcSet: "/img/koncepciya-otelya-v-hibinah/slides/slide-03.webp 1x, /img/koncepciya-otelya-v-hibinah/slides/slide-03@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"ledoviy": {
@@ -203,10 +204,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "ledoviy-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/ledoviy/slides/slide-1.webp", srcSet: "/img/ledoviy/slides/slide-1.webp 1x, /img/ledoviy/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/ledoviy/slides/slide-2.webp", srcSet: "/img/ledoviy/slides/slide-2.webp 1x, /img/ledoviy/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/ledoviy/slides/slide-3.webp", srcSet: "/img/ledoviy/slides/slide-3.webp 1x, /img/ledoviy/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/ledoviy/slides/slide-4.webp", srcSet: "/img/ledoviy/slides/slide-4.webp 1x, /img/ledoviy/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/ledoviy/slides/slide-1.webp", srcSet: "/img/ledoviy/slides/slide-1.webp 1x, /img/ledoviy/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/ledoviy/slides/slide-2.webp", srcSet: "/img/ledoviy/slides/slide-2.webp 1x, /img/ledoviy/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/ledoviy/slides/slide-3.webp", srcSet: "/img/ledoviy/slides/slide-3.webp 1x, /img/ledoviy/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/ledoviy/slides/slide-4.webp", srcSet: "/img/ledoviy/slides/slide-4.webp 1x, /img/ledoviy/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"magadan": {
@@ -219,10 +220,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "magadan-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/magadan/slides/slide-1.webp", srcSet: "/img/magadan/slides/slide-1.webp 1x, /img/magadan/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/magadan/slides/slide-2.webp", srcSet: "/img/magadan/slides/slide-2.webp 1x, /img/magadan/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/magadan/slides/slide-3.webp", srcSet: "/img/magadan/slides/slide-3.webp 1x, /img/magadan/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/magadan/slides/slide-4.webp", srcSet: "/img/magadan/slides/slide-4.webp 1x, /img/magadan/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/magadan/slides/slide-1.webp", srcSet: "/img/magadan/slides/slide-1.webp 1x, /img/magadan/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/magadan/slides/slide-2.webp", srcSet: "/img/magadan/slides/slide-2.webp 1x, /img/magadan/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/magadan/slides/slide-3.webp", srcSet: "/img/magadan/slides/slide-3.webp 1x, /img/magadan/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/magadan/slides/slide-4.webp", srcSet: "/img/magadan/slides/slide-4.webp 1x, /img/magadan/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"masterskaya": {
@@ -235,10 +236,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "masterskaya-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/masterskaya/slides/slide-1.webp", srcSet: "/img/masterskaya/slides/slide-1.webp 1x, /img/masterskaya/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/masterskaya/slides/slide-2.webp", srcSet: "/img/masterskaya/slides/slide-2.webp 1x, /img/masterskaya/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/masterskaya/slides/slide-3.webp", srcSet: "/img/masterskaya/slides/slide-3.webp 1x, /img/masterskaya/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/masterskaya/slides/slide-4.webp", srcSet: "/img/masterskaya/slides/slide-4.webp 1x, /img/masterskaya/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/masterskaya/slides/slide-1.webp", srcSet: "/img/masterskaya/slides/slide-1.webp 1x, /img/masterskaya/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/masterskaya/slides/slide-2.webp", srcSet: "/img/masterskaya/slides/slide-2.webp 1x, /img/masterskaya/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/masterskaya/slides/slide-3.webp", srcSet: "/img/masterskaya/slides/slide-3.webp 1x, /img/masterskaya/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/masterskaya/slides/slide-4.webp", srcSet: "/img/masterskaya/slides/slide-4.webp 1x, /img/masterskaya/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"miss-rossiya": {
@@ -251,23 +252,22 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "klaster-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/miss-rossiya/slides/slide-01.webp", srcSet: "/img/miss-rossiya/slides/slide-01.webp 1x, /img/miss-rossiya/slides/slide-01@2x.webp 2x" },
-			{ image: "/img/miss-rossiya/slides/slide-02.webp", srcSet: "/img/miss-rossiya/slides/slide-02.webp 1x, /img/miss-rossiya/slides/slide-02@2x.webp 2x" },
-			{ image: "/img/miss-rossiya/slides/slide-03.webp", srcSet: "/img/miss-rossiya/slides/slide-03.webp 1x, /img/miss-rossiya/slides/slide-03@2x.webp 2x" },
+			{ image: "/img/miss-rossiya/slides/slide-01.webp", srcSet: "/img/miss-rossiya/slides/slide-01.webp 1x, /img/miss-rossiya/slides/slide-01@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/miss-rossiya/slides/slide-02.webp", srcSet: "/img/miss-rossiya/slides/slide-02.webp 1x, /img/miss-rossiya/slides/slide-02@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/miss-rossiya/slides/slide-03.webp", srcSet: "/img/miss-rossiya/slides/slide-03.webp 1x, /img/miss-rossiya/slides/slide-03@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"nacionalnyj-konkurs-miss-rossiya": {
 		slug: "nacionalnyj-konkurs-miss-rossiya",
 		title: "Национальный конкурс «Мисс Россия». 2026 г.",
 		titleHtml: "Национальный конкурс «Мисс Россия». 2026 г.",
-		category: "",
+		category: "Проектирование и изготовление декораций",
 		breadcrumbCategory: "Проектирование и изготовление декораций",
 		breadcrumbTitle: "Национальный конкурс «Мисс Россия». 2026 г.",
-		breadcrumbTabletArrowInPicture: false,
 		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/nacionalnyj-konkurs-miss-rossiya/slides/slide-1.webp", srcSet: "/img/nacionalnyj-konkurs-miss-rossiya/slides/slide-1.webp 1x, /img/nacionalnyj-konkurs-miss-rossiya/slides/slide-1@2x.webp 2x" },
+			{ image: "/img/nacionalnyj-konkurs-miss-rossiya/slides/slide-1.webp", srcSet: "/img/nacionalnyj-konkurs-miss-rossiya/slides/slide-1.webp 1x, /img/nacionalnyj-konkurs-miss-rossiya/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"naves": {
@@ -280,10 +280,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "naves-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/naves/slides/slide-1.webp", srcSet: "/img/naves/slides/slide-1.webp 1x, /img/naves/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/naves/slides/slide-2.webp", srcSet: "/img/naves/slides/slide-2.webp 1x, /img/naves/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/naves/slides/slide-3.webp", srcSet: "/img/naves/slides/slide-3.webp 1x, /img/naves/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/naves/slides/slide-4.webp", srcSet: "/img/naves/slides/slide-4.webp 1x, /img/naves/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/naves/slides/slide-1.webp", srcSet: "/img/naves/slides/slide-1.webp 1x, /img/naves/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/naves/slides/slide-2.webp", srcSet: "/img/naves/slides/slide-2.webp 1x, /img/naves/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/naves/slides/slide-3.webp", srcSet: "/img/naves/slides/slide-3.webp 1x, /img/naves/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/naves/slides/slide-4.webp", srcSet: "/img/naves/slides/slide-4.webp 1x, /img/naves/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"obi": {
@@ -296,9 +296,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "obi-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/obi/slides/slide-1.webp", srcSet: "/img/obi/slides/slide-1.webp 1x, /img/obi/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/obi/slides/slide-2.webp", srcSet: "/img/obi/slides/slide-2.webp 1x, /img/obi/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/obi/slides/slide-3.webp", srcSet: "/img/obi/slides/slide-3.webp 1x, /img/obi/slides/slide-3@2x.webp 2x" },
+			{ image: "/img/obi/slides/slide-1.webp", srcSet: "/img/obi/slides/slide-1.webp 1x, /img/obi/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/obi/slides/slide-2.webp", srcSet: "/img/obi/slides/slide-2.webp 1x, /img/obi/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/obi/slides/slide-3.webp", srcSet: "/img/obi/slides/slide-3.webp 1x, /img/obi/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"office": {
@@ -311,10 +311,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "office-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/office/slides/slide-1.webp", srcSet: "/img/office/slides/slide-1.webp 1x, /img/office/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/office/slides/slide-2.webp", srcSet: "/img/office/slides/slide-2.webp 1x, /img/office/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/office/slides/slide-3.webp", srcSet: "/img/office/slides/slide-3.webp 1x, /img/office/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/office/slides/slide-4.webp", srcSet: "/img/office/slides/slide-4.webp 1x, /img/office/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/office/slides/slide-1.webp", srcSet: "/img/office/slides/slide-1.webp 1x, /img/office/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/office/slides/slide-2.webp", srcSet: "/img/office/slides/slide-2.webp 1x, /img/office/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/office/slides/slide-3.webp", srcSet: "/img/office/slides/slide-3.webp 1x, /img/office/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/office/slides/slide-4.webp", srcSet: "/img/office/slides/slide-4.webp 1x, /img/office/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"riverclub-house-2": {
@@ -327,10 +327,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "riverclub-house2-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/riverclub-house2/slides/slide-1.webp", srcSet: "/img/riverclub-house2/slides/slide-1.webp 1x, /img/riverclub-house2/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/riverclub-house2/slides/slide-2.webp", srcSet: "/img/riverclub-house2/slides/slide-2.webp 1x, /img/riverclub-house2/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/riverclub-house2/slides/slide-3.webp", srcSet: "/img/riverclub-house2/slides/slide-3.webp 1x, /img/riverclub-house2/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/riverclub-house2/slides/slide-4.webp", srcSet: "/img/riverclub-house2/slides/slide-4.webp 1x, /img/riverclub-house2/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/riverclub-house2/slides/slide-1.webp", srcSet: "/img/riverclub-house2/slides/slide-1.webp 1x, /img/riverclub-house2/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/riverclub-house2/slides/slide-2.webp", srcSet: "/img/riverclub-house2/slides/slide-2.webp 1x, /img/riverclub-house2/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/riverclub-house2/slides/slide-3.webp", srcSet: "/img/riverclub-house2/slides/slide-3.webp 1x, /img/riverclub-house2/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/riverclub-house2/slides/slide-4.webp", srcSet: "/img/riverclub-house2/slides/slide-4.webp 1x, /img/riverclub-house2/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"riverclub-house-3": {
@@ -343,10 +343,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "riverclub-house3-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/riverclub-house3/slides/slide-1.webp", srcSet: "/img/riverclub-house3/slides/slide-1.webp 1x, /img/riverclub-house3/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/riverclub-house3/slides/slide-2.webp", srcSet: "/img/riverclub-house3/slides/slide-2.webp 1x, /img/riverclub-house3/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/riverclub-house3/slides/slide-3.webp", srcSet: "/img/riverclub-house3/slides/slide-3.webp 1x, /img/riverclub-house3/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/riverclub-house3/slides/slide-4.webp", srcSet: "/img/riverclub-house3/slides/slide-4.webp 1x, /img/riverclub-house3/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/riverclub-house3/slides/slide-1.webp", srcSet: "/img/riverclub-house3/slides/slide-1.webp 1x, /img/riverclub-house3/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/riverclub-house3/slides/slide-2.webp", srcSet: "/img/riverclub-house3/slides/slide-2.webp 1x, /img/riverclub-house3/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/riverclub-house3/slides/slide-3.webp", srcSet: "/img/riverclub-house3/slides/slide-3.webp 1x, /img/riverclub-house3/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/riverclub-house3/slides/slide-4.webp", srcSet: "/img/riverclub-house3/slides/slide-4.webp 1x, /img/riverclub-house3/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"russkij-shef": {
@@ -359,7 +359,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "baza-otdyha-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/russkij-shef/slides/slide-1.webp", srcSet: "/img/russkij-shef/slides/slide-1.webp 1x, /img/russkij-shef/slides/slide-1@2x.webp 2x" },
+			{ image: "/img/russkij-shef/slides/slide-1.webp", srcSet: "/img/russkij-shef/slides/slide-1.webp 1x, /img/russkij-shef/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"russkij-vyzov-2025": {
@@ -372,7 +372,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "rus-vyzov",
 		pagination: false,
 		slides: [
-			{ image: "/img/rus-vyzov/slides/slide-1.webp", srcSet: "/img/rus-vyzov/slides/slide-1.webp 1x, /img/rus-vyzov/slides/slide-1@2x.webp 2x" },
+			{ image: "/img/rus-vyzov/slides/slide-1.webp", srcSet: "/img/rus-vyzov/slides/slide-1.webp 1x, /img/rus-vyzov/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"serpuxov": {
@@ -385,10 +385,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "serpuxov-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/serpuxov/slides/slide-1.webp", srcSet: "/img/serpuxov/slides/slide-1.webp 1x, /img/serpuxov/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/serpuxov/slides/slide-2.webp", srcSet: "/img/serpuxov/slides/slide-2.webp 1x, /img/serpuxov/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/serpuxov/slides/slide-3.webp", srcSet: "/img/serpuxov/slides/slide-3.webp 1x, /img/serpuxov/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/serpuxov/slides/slide-4.webp", srcSet: "/img/serpuxov/slides/slide-4.webp 1x, /img/serpuxov/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/serpuxov/slides/slide-1.webp", srcSet: "/img/serpuxov/slides/slide-1.webp 1x, /img/serpuxov/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/serpuxov/slides/slide-2.webp", srcSet: "/img/serpuxov/slides/slide-2.webp 1x, /img/serpuxov/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/serpuxov/slides/slide-3.webp", srcSet: "/img/serpuxov/slides/slide-3.webp 1x, /img/serpuxov/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/serpuxov/slides/slide-4.webp", srcSet: "/img/serpuxov/slides/slide-4.webp 1x, /img/serpuxov/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"stadion-iskra": {
@@ -401,7 +401,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/stadion-iskra/slides/slide-01.webp", srcSet: "/img/stadion-iskra/slides/slide-01.webp 1x, /img/stadion-iskra/slides/slide-01@2x.webp 2x" },
+			{ image: "/img/stadion-iskra/slides/slide-01.webp", srcSet: "/img/stadion-iskra/slides/slide-01.webp 1x, /img/stadion-iskra/slides/slide-01@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"studia-rutube": {
@@ -414,7 +414,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "klaster-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/studia-rutube/slides/slide-1.webp", srcSet: "/img/studia-rutube/slides/slide-1.webp 1x, /img/studia-rutube/slides/slide-1@2x.webp 2x" },
+			{ image: "/img/studia-rutube/slides/slide-1.webp", srcSet: "/img/studia-rutube/slides/slide-1.webp 1x, /img/studia-rutube/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"studia": {
@@ -427,9 +427,9 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "studia-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/studia/slides/slide-1.webp", srcSet: "/img/studia/slides/slide-1.webp 1x, /img/studia/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/studia/slides/slide-2.webp", srcSet: "/img/studia/slides/slide-2.webp 1x, /img/studia/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/studia/slides/slide-3.webp", srcSet: "/img/studia/slides/slide-3.webp 1x, /img/studia/slides/slide-3@2x.webp 2x" },
+			{ image: "/img/studia/slides/slide-1.webp", srcSet: "/img/studia/slides/slide-1.webp 1x, /img/studia/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/studia/slides/slide-2.webp", srcSet: "/img/studia/slides/slide-2.webp 1x, /img/studia/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/studia/slides/slide-3.webp", srcSet: "/img/studia/slides/slide-3.webp 1x, /img/studia/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"tnt-ruletka": {
@@ -442,7 +442,7 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "house-riverclub-main",
 		pagination: false,
 		slides: [
-			{ image: "/img/tnt-ruletka/slides/slide-01.webp", srcSet: "/img/tnt-ruletka/slides/slide-01.webp 1x, /img/tnt-ruletka/slides/slide-01@2x.webp 2x" },
+			{ image: "/img/tnt-ruletka/slides/slide-01.webp", srcSet: "/img/tnt-ruletka/slides/slide-01.webp 1x, /img/tnt-ruletka/slides/slide-01@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 	"tumen-filarmonia": {
@@ -455,10 +455,10 @@ export const projectPages: Record<string, ProjectPageData> = {
 		mainClass: "tumen-filarmonia-main",
 		pagination: true,
 		slides: [
-			{ image: "/img/tumen-filarmonia/slides/slide-1.webp", srcSet: "/img/tumen-filarmonia/slides/slide-1.webp 1x, /img/tumen-filarmonia/slides/slide-1@2x.webp 2x" },
-			{ image: "/img/tumen-filarmonia/slides/slide-2.webp", srcSet: "/img/tumen-filarmonia/slides/slide-2.webp 1x, /img/tumen-filarmonia/slides/slide-2@2x.webp 2x" },
-			{ image: "/img/tumen-filarmonia/slides/slide-3.webp", srcSet: "/img/tumen-filarmonia/slides/slide-3.webp 1x, /img/tumen-filarmonia/slides/slide-3@2x.webp 2x" },
-			{ image: "/img/tumen-filarmonia/slides/slide-4.webp", srcSet: "/img/tumen-filarmonia/slides/slide-4.webp 1x, /img/tumen-filarmonia/slides/slide-4@2x.webp 2x" },
+			{ image: "/img/tumen-filarmonia/slides/slide-1.webp", srcSet: "/img/tumen-filarmonia/slides/slide-1.webp 1x, /img/tumen-filarmonia/slides/slide-1@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/tumen-filarmonia/slides/slide-2.webp", srcSet: "/img/tumen-filarmonia/slides/slide-2.webp 1x, /img/tumen-filarmonia/slides/slide-2@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/tumen-filarmonia/slides/slide-3.webp", srcSet: "/img/tumen-filarmonia/slides/slide-3.webp 1x, /img/tumen-filarmonia/slides/slide-3@2x.webp 2x", width: 1920, height: 842 },
+			{ image: "/img/tumen-filarmonia/slides/slide-4.webp", srcSet: "/img/tumen-filarmonia/slides/slide-4.webp 1x, /img/tumen-filarmonia/slides/slide-4@2x.webp 2x", width: 1920, height: 842 },
 		],
 	},
 }

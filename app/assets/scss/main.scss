@@ -10,11 +10,8 @@
 @import './base/_sticky-footer';
 
 /* Blocks */
-@import './blocks/_card-swiper';
-@import './blocks/_footer-form';
 @import './blocks/_footer';
 @import './blocks/_header-hero';
-@import './blocks/_header-slider';
 @import './blocks/_header';
 @import './blocks/_icons';
 @import './blocks/_logo';
@@ -23,10 +20,8 @@
 @import './blocks/_mobile-nav';
 @import './blocks/_my-swiper';
 @import './blocks/_nav-icon';
-@import './blocks/_nav';
 @import './blocks/_social-icons';
 @import './blocks/_swiper';
-@import './blocks/_titles';
 @import './blocks/_project-hero';
 @import './blocks/_project-layout';
 @import './blocks/about/_education-background';
@@ -66,7 +61,6 @@
 @import './blocks/studia-rutube/_studia-rutube-items';
 @import './blocks/tnt-ruletka/_tnt-ruletka-items';
 @import './blocks/tumen-filarmonia/_tumen-filarmonia-items';
-@import './blocks/uslugi/_form-uslugi';
 @import './blocks/uslugi/_uslugi';
 @import './blocks/work-steps/_header';
 @import './blocks/work-steps/_project-structure';

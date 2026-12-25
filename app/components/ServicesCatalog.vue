@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { serviceImage, services } from '~/data/services'
+import { serviceImage, serviceImageSize, services } from '~/data/services'
 
 function itemLines(item: string) {
 	return item.split('\n')
@@ -10,20 +10,24 @@ function itemLines(item: string) {
 	<div class="uslugi-holder">
 		<template v-for="(service, index) in services" :key="service.titleLines.join(' ')">
 			<section v-if="index % 2 === 1" class="uslugi-even-row">
-				<picture>
-					<img
-						class="uslugi-even-row__img uslugi-img-desktop"
-						:src="serviceImage(service.image)"
-						alt=""
-					/>
-				</picture>
-				<picture>
-					<img
-						class="uslugi-even-row__img uslugi-img-tablet"
-						:src="serviceImage(service.image, true)"
-						alt=""
-					/>
-				</picture>
+				<img
+					class="uslugi-even-row__img uslugi-img-desktop"
+					:src="serviceImage(service.image)"
+					:width="serviceImageSize(service.image).width"
+					:height="serviceImageSize(service.image).height"
+					loading="lazy"
+					decoding="async"
+					alt=""
+				/>
+				<img
+					class="uslugi-even-row__img uslugi-img-tablet"
+					:src="serviceImage(service.image, true)"
+					:width="serviceImageSize(service.image, true).width"
+					:height="serviceImageSize(service.image, true).height"
+					loading="lazy"
+					decoding="async"
+					alt=""
+				/>
 
 				<div class="container-right-60 bg-beige">
 					<div class="uslugi-text-block-wrapper-right">
@@ -72,20 +76,25 @@ function itemLines(item: string) {
 						</ul>
 					</div>
 
-					<picture>
-						<img
-							class="uslugi-img-desktop"
-							:src="serviceImage(service.image)"
-							alt=""
-						/>
-					</picture>
-					<picture>
-						<img
-							class="uslugi-img-tablet"
-							:src="serviceImage(service.image, true)"
-							alt=""
-						/>
-					</picture>
+					<img
+						class="uslugi-img-desktop"
+						:src="serviceImage(service.image)"
+						:width="serviceImageSize(service.image).width"
+						:height="serviceImageSize(service.image).height"
+						:loading="index === 0 ? 'eager' : 'lazy'"
+						:fetchpriority="index === 0 ? 'high' : undefined"
+						decoding="async"
+						alt=""
+					/>
+					<img
+						class="uslugi-img-tablet"
+						:src="serviceImage(service.image, true)"
+						:width="serviceImageSize(service.image, true).width"
+						:height="serviceImageSize(service.image, true).height"
+						loading="lazy"
+						decoding="async"
+						alt=""
+					/>
 				</div>
 			</div>
 		</template>

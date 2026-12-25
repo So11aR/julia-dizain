@@ -7,6 +7,8 @@ usePageSeo({
 </script>
 
 <template>
-	<ContactsHeader />
-	<ContactsInfo />
+	<main>
+		<ContactsHeader />
+		<ContactsInfo />
+	</main>
 </template>

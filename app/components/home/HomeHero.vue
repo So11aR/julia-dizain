@@ -1,15 +1,14 @@
 <template>
 	<section class="hero-block">
-		<picture>
-			<img
-				src="/img/logo.webp"
-				srcset="/img/logo.webp 1x, /img/logo@2x.webp 2x"
-				alt=""
-				width="150"
-				height="220"
-				fetchpriority="high"
-			/>
-		</picture>
+		<img
+			src="/img/logo.webp"
+			srcset="/img/logo.webp 1x, /img/logo@2x.webp 2x"
+			alt=""
+			width="150"
+			height="220"
+			fetchpriority="high"
+			decoding="async"
+		/>
 		<h1 class="hero-block__title">
 			Современная архитектура и&nbsp;дизайн интерьеров премиум класса
 		</h1>

@@ -170,3 +170,25 @@ export function serviceImage(image: number, tablet = false) {
 	const fileNumber = tablet ? tabletImage : image
 	return `/img/page-uslugi/${tablet ? 'tablet/' : ''}pic-${String(fileNumber).padStart(2, '0')}.webp`
 }
+
+const serviceImageSizes: Record<number, { width: number; height: number }> = {
+	1: { width: 845, height: 628 },
+	2: { width: 880, height: 628 },
+	3: { width: 880, height: 628 },
+	4: { width: 840, height: 628 },
+	5: { width: 880, height: 628 },
+	6: { width: 880, height: 628 },
+	7: { width: 880, height: 628 },
+	8: { width: 880, height: 628 },
+	9: { width: 940, height: 628 },
+	10: { width: 940, height: 628 },
+	11: { width: 940, height: 639 },
+	12: { width: 940, height: 628 },
+}
+
+const tabletServiceImageSize = { width: 318, height: 356 }
+
+export function serviceImageSize(image: number, tablet = false) {
+	if (tablet) return tabletServiceImageSize
+	return serviceImageSizes[image] ?? { width: 880, height: 628 }
+}

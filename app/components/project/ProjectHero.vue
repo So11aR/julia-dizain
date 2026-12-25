@@ -55,14 +55,16 @@ onBeforeUnmount(() => {
 				<div class="swiper-wrapper">
 					<div v-for="(slide, index) in slides" :key="slide.image" class="swiper-slide">
 						<div class="project-card">
-							<picture>
-								<img
-									:src="slide.image"
-									:srcset="slide.srcSet"
-									alt=""
-									decoding="async"
-								/>
-							</picture>
+							<img
+								:src="slide.image"
+								:srcset="slide.srcSet"
+								:width="slide.width"
+								:height="slide.height"
+								:loading="index === 0 ? 'eager' : 'lazy'"
+								:fetchpriority="index === 0 ? 'high' : undefined"
+								decoding="async"
+								alt=""
+							/>
 						</div>
 					</div>
 				</div>

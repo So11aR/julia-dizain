@@ -7,9 +7,11 @@ usePageSeo({
 </script>
 
 <template>
-	<WorkStepsHero />
-	<WorkStepsProjectStructure />
-	<WorkStepsWorkingStages />
-	<WorkStepsPurchaseStages />
-	<WorkStepsCta />
+	<main>
+		<WorkStepsHero />
+		<WorkStepsProjectStructure />
+		<WorkStepsWorkingStages />
+		<WorkStepsPurchaseStages />
+		<WorkStepsCta />
+	</main>
 </template>

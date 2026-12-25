@@ -37,6 +37,7 @@ export interface CertificateItem {
 	fullSrc: string
 	caption: string
 	width: number
+	height: number
 	bordered?: boolean
 }
 
@@ -46,19 +47,22 @@ export const certificates: CertificateItem[] = [
 		fullSrc: '/img/page-about/cerificates/certificate-01@2x.webp',
 		caption: 'GPM',
 		width: 370,
+		height: 476,
 	},
 	{
 		src: '/img/page-about/cerificates/certificate-02.webp',
 		fullSrc: '/img/page-about/cerificates/certificate-02@2x.webp',
 		caption: 'GPM',
 		width: 550,
+		height: 389,
 		bordered: true,
 	},
 	{
 		src: '/img/page-about/cerificates/certificate-03.webp',
-		fullSrc: '/img/page-about/cerificates/certificate-03@2x.webp',
+		fullSrc: '/img/page-about/cerificates/certificate-03.webp',
 		caption: 'GPM',
 		width: 550,
+		height: 388,
 		bordered: true,
 	},
 ]

@@ -5,9 +5,14 @@
 				<h2 class="work-steps-footer-form__h1">Срок проектирования</h2>
 
 				<div class="work-steps-footer-form__arrow-text">
-					<picture>
-						<img src="/img/pages-work-steps/right-arrow.webp" alt="" />
-					</picture>
+					<img
+						src="/img/pages-work-steps/right-arrow.webp"
+						alt=""
+						width="455"
+						height="16"
+						loading="lazy"
+						decoding="async"
+					/>
 					<span>3 месяца</span>
 				</div>
 			</div>

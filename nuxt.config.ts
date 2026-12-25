@@ -25,14 +25,37 @@ export default defineNuxtConfig({
 
 	runtimeConfig: {
 		public: {
+			siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://www.solntseva.pro',
 			chatraId: process.env.NUXT_PUBLIC_CHATRA_ID || 'TY8We98re9ZX4PhP6',
+		},
+	},
+
+	// Keep the lazily loaded Fancybox chunks out of Nuxt's automatic prefetch hints.
+	hooks: {
+		'build:manifest'(manifest) {
+			for (const [id, chunk] of Object.entries(manifest)) {
+				const files = [id, chunk.file, ...(chunk.css ?? []), ...(chunk.assets ?? [])]
+				if (files.some((file) => file.includes('fancybox'))) {
+					chunk.prefetch = false
+				}
+			}
 		},
 	},
 
 	nitro: {
 		prerender: {
 			crawlLinks: true,
-			routes: ['/', '/about', '/uslugi', '/portfolio', '/work-steps', '/contacts', '/politics'],
+			routes: [
+				'/',
+				'/about',
+				'/uslugi',
+				'/portfolio',
+				'/work-steps',
+				'/contacts',
+				'/politics',
+				'/sitemap.xml',
+				'/robots.txt',
+			],
 		},
 	},
 

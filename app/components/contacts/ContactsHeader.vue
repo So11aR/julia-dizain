@@ -8,13 +8,15 @@ import { contacts } from '~/data/navigation'
 			<section class="header-contacts-wrapper">
 				<div class="header-contacts-image">
 					<div class="header-contacts-image__top-bg"></div>
-					<picture>
-						<img
-							src="/img/page-contacts/julia.webp"
-							alt=""
-							class="absolute-contacts-header-img"
-						/>
-					</picture>
+					<img
+						src="/img/page-contacts/julia.webp"
+						alt=""
+						width="341"
+						height="486"
+						fetchpriority="high"
+						decoding="async"
+						class="absolute-contacts-header-img"
+					/>
 					<div class="header-contacts-image__bottom-bg"></div>
 				</div>
 
@@ -37,20 +39,24 @@ import { contacts } from '~/data/navigation'
 						<SocialLinks variant="contacts" />
 					</div>
 
-					<picture>
-						<img
-							src="/img/page-contacts/big-logo.webp"
-							alt=""
-							class="absolute-contacts-info-image"
-						/>
-					</picture>
-					<picture>
-						<img
-							src="/img/pages-work-steps/half-logo-right.webp"
-							alt=""
-							class="absolute-contacts-info-image-tablet"
-						/>
-					</picture>
+					<img
+						src="/img/page-contacts/big-logo.webp"
+						alt=""
+						width="447"
+						height="661"
+						loading="lazy"
+						decoding="async"
+						class="absolute-contacts-info-image"
+					/>
+					<img
+						src="/img/pages-work-steps/half-logo-right.webp"
+						alt=""
+						width="100"
+						height="298"
+						loading="lazy"
+						decoding="async"
+						class="absolute-contacts-info-image-tablet"
+					/>
 				</div>
 
 				<div class="header-contacts-mobile-lines"></div>

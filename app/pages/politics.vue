@@ -7,5 +7,7 @@ usePageSeo({
 </script>
 
 <template>
-	<PoliticsContent />
+	<main>
+		<PoliticsContent />
+	</main>
 </template>

@@ -34,13 +34,14 @@
 					до&nbsp;ввода объекта в&nbsp;эксплуатацию.
 				</p>
 
-				<picture>
-					<img
-						class="absolute-image-about"
-						src="/img/julia-about-page.webp"
-						alt="Юлия Солнцева"
-					/>
-				</picture>
+				<img
+					class="absolute-image-about"
+					src="/img/julia-about-page.webp"
+					width="663"
+					height="631"
+					decoding="async"
+					alt="Юлия Солнцева"
+				/>
 			</section>
 		</div>
 	</div>
@@ -48,9 +49,13 @@
 	<div class="about-mobile">
 		<div class="about-mobile__top-row">
 			<div class="about-mobile__beige-block">
-				<picture>
-					<img src="/img/page-about/logo-avatar.webp" alt="Юлия Солнцева" />
-				</picture>
+				<img
+					src="/img/page-about/logo-avatar.webp"
+					width="259"
+					height="277"
+					decoding="async"
+					alt="Юлия Солнцева"
+				/>
 			</div>
 		</div>
 

@@ -7,9 +7,15 @@
 		<div class="container-right-70 about-me-mobile-container">
 			<div class="about-me-wrapper">
 				<div class="about-me-wrapper__info">
-					<picture>
-						<img class="absolute-image" src="/img/julia.webp" alt="Юлия Солнцева" />
-					</picture>
+					<img
+						class="absolute-image"
+						src="/img/julia.webp"
+						alt="Юлия Солнцева"
+						width="555"
+						height="611"
+						loading="lazy"
+						decoding="async"
+					/>
 					<div class="row-info__top">
 						<div class="info-top-heading">
 							<h2 class="about-me-wrapper__header">Обо мне</h2>

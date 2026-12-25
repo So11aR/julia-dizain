@@ -13,7 +13,7 @@ export const homeProjects: ProjectPreview[] = [
 	{
 		slug: 'festival-molodezhi',
 		title: 'Международный фестиваль молодежи\u00a0— 2026\u00a0г.',
-		image: '/img/projects/project-07.webp',
+		image: '/img/portfolio/short/pic-24.webp',
 	},
 	{
 		slug: 'office',

@@ -18,9 +18,15 @@ usePageSeo({
 				органам чувств его владельцев.
 			</h2>
 
-			<picture>
-				<img src="/img/logo-big.webp" alt="" class="opinion-block__img" />
-			</picture>
+			<img
+				src="/img/logo-big.webp"
+				alt=""
+				width="171"
+				height="256"
+				loading="lazy"
+				decoding="async"
+				class="opinion-block__img"
+			/>
 		</div>
 
 		<AboutHowWeWork />
